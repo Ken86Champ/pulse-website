@@ -1,0 +1,3 @@
+# PULSE reference-layout preview
+Base: bf5df52b3afe78ac1cdfc61caf9100dbbc74c0a2 (production deployment).
+All original scripts retained byte-for-byte. Original six-scene demo, app gallery, video, legal, checkout destinations and language control retained. New layout follows supplied reference. No unverified press mentions, testimonials or free-trial promise added. The hero asset is a reference crop, not verified photography. Preview only; visual/browser QA and production approval outstanding.
