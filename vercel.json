@@ -47,5 +47,47 @@
     "api/trial-confirmation.js": {
       "includeFiles": "legal/versions/**"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/personal-v4.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/personal-v3.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/personal-v2.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/personal-launch-preview.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/personal-trial-preview.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/mitgliedschaft.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/business-betreuungstag.html",
+      "destination": "/unternehmen.html",
+      "permanent": false
+    },
+    {
+      "source": "/business-tour-visualisierung.html",
+      "destination": "/unternehmen.html",
+      "permanent": false
+    }
+  ]
 }

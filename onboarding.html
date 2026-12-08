@@ -40,10 +40,11 @@ button.primary:hover{filter:brightness(1.06)}
 .field.pulse-invalid input:not([type=checkbox]),.field.pulse-invalid select,.field.pulse-invalid textarea,.field.pulse-invalid .choice-grid,.field.pulse-invalid .equipment-groups{border-color:#dc3545!important;outline-color:#dc3545!important}
 .field.pulse-invalid>label{color:#b42336!important}
 .pulse-field-error{color:#b42336;font-size:12px;font-weight:650;margin:7px 0 0}
-</style><link rel="stylesheet" href="site-footer.css?v=20261126-1">
-</head><body><div class="shell"><header><a class="pulse-brand" href="personal-v4.html" aria-label="PULSE Startseite"><span class="brand-badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span><span>PULSE</span></a><span class="header-divider"></span><div class="sub">Dein persönliches Coaching beginnt hier</div></header><div class="bar"><div class="fill" id="progress"></div></div><div class="stage-heading"><span class="eyebrow">DEIN PERSÖNLICHER ASSISTENT 24/7</span><h1>Dein persönliches Coaching. <em>In 7 Schritten.</em></h1><p>Erzähl PULSE, was du erreichen möchtest. Wir erstellen daraus dein individuelles Coaching-Profil – bevor du eine Mitgliedschaft abschliesst.</p></div><main id="chat" aria-live="polite"></main><div class="footer">Deine Angaben werden erst nach deiner ausdrücklichen Bestätigung sicher übertragen. Noch keine Zahlung.</div></div>
-<script src="/onboarding-schema.js"></script>
-<script src="/checkout-availability.js"></script>
+</style><link rel="stylesheet" href="onboarding-v4.css?v=2">
+</head><body class="ob"><div class="shell"><header class="ob-nav"><div class="ob-nav__in"><a class="brand" href="index.html" aria-label="PULSE Startseite"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span>PULSE</a><div class="sub">Dein persönliches Coaching beginnt hier</div><a class="ob-nav__back" href="index.html">Zur Startseite</a></div></header><div class="ob-grid"><aside class="ob-side" aria-label="Dein Weg zu PULSE"><p class="ob-side__eb">PULSE Personal</p><h2 class="ob-side__h">7 Tage kostenlos.<span>Danach CHF 98 / Monat.</span></h2><ol class="ob-steps"><li><i>1</i><span></span></li><li><i>2</i><span></span></li><li><i>3</i><span></span></li><li><i>4</i><span></span></li><li><i>5</i><span></span></li><li><i>6</i><span></span></li><li><i>7</i><span></span></li></ol><ul class="ob-trust"></ul><div class="ob-side__m"></div></aside><div class="ob-main"><div class="bar"><div class="fill" id="progress"></div></div><div class="stage-heading"><span class="eyebrow">DEIN PERSÖNLICHER ASSISTENT 24/7</span><h1>Dein persönliches Coaching. <em>In 7 Schritten.</em></h1><p>Erzähl PULSE, was du erreichen möchtest. Wir erstellen daraus dein individuelles Coaching-Profil – bevor du eine Mitgliedschaft abschliesst.</p></div><main id="chat" aria-live="polite"></main><div class="footer">Deine Angaben werden erst nach deiner ausdrücklichen Bestätigung sicher übertragen. Noch keine Zahlung.</div></div></div></div>
+<script src="onboarding-schema.js"></script>
+<script src="checkout-availability.js"></script>
+<script src="onboarding-v4.js" defer></script>
 <script>
 (()=>{'use strict';
 const {groups,countryCodes,consentVersion:paidConsentVersion,trialConsentVersion,latestEligibleBirthDate}=window.pulseOnboardingSchema;
@@ -183,10 +184,16 @@ draw();
 const cancelled=new URLSearchParams(location.hash.slice(1)).get('cancelled');
 if(cancelled)showCancellation(cancelled);
 })();
-</script><footer id="pulse-footer" aria-label="PULSE Seiteninformationen">
-  <div class="pulse-footer-inner">
-    <div class="pulse-footer-top"><a class="pulse-footer-brand" href="personal-v4.html" aria-label="PULSE Startseite"><span class="pulse-footer-badge"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span>PULSE</a><p>Dein Ziel. Dein Plan. Tägliche Begleitung über Chat und App.</p></div>
-    <nav class="pulse-footer-links" aria-label="PULSE Seiten und Rechtliches"><a href="personal-v4.html">Für Privatkunden</a><a href="unternehmen.html">Für Unternehmen</a><a href="affiliate.html">Partnerprogramm</a><a href="personal-v4.html#app-download">App-Vorschau</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGBs</a><a href="disclaimer.html">Gesundheits-/KI-Hinweis</a><a href="abo-kuendigen.html">Abo kündigen</a><a href="widerruf.html">Widerruf</a><a href="kontakt.html">Kontakt &amp; Support</a></nav>
-    <p class="pulse-footer-copyright">© 2026 10X Group GmbH</p>
+</script><footer class="sfoot">
+  <div class="wrap">
+    <div class="sfoot__in">
+      <div><a href="index.html" class="brand"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span>PULSE</a><p>Results as a Service.<br>Dein persönlicher Health Coach mit App.</p></div>
+      <nav class="sfoot__nav" aria-label="Weitere Seiten">
+        <div><b>PULSE</b><a href="index.html">Für Privatkunden</a><a href="unternehmen.html">Für Unternehmen</a><a href="affiliate.html">Partnerprogramm</a><a href="index.html#app-download">App-Download</a></div>
+        <div><b>Rechtliches</b><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a><a href="disclaimer.html">Gesundheits- &amp; KI-Hinweis</a></div>
+        <div><b>Service</b><a href="abo-kuendigen.html">Abo kündigen</a><a href="widerruf.html">Widerruf</a><a href="kontakt.html">Kontakt &amp; Support</a></div>
+      </nav>
+    </div>
+    <small>© 2026 10X Group GmbH · Ulmenstrasse 11 · 9000 St. Gallen</small>
   </div>
 </footer></body></html>

@@ -5,11 +5,10 @@ if (process.env.VERCEL_ENV === 'production' &&
     (process.env.PULSE_B2C_TRIAL_ENABLED !== 'true' || process.env.PULSE_TRIAL_LAUNCH_VERIFIED !== 'true')) {
   throw new Error('Launch gesperrt: 7-Tage-Test muss aktiviert und vollständig verifiziert sein.');
 }
-require('node:child_process').execFileSync(process.execPath, [join(__dirname, 'sync-footers.js'), '--check'], { stdio: 'inherit' });
 const root = join(__dirname, '..'), output = join(root, 'public');
 rmSync(output, { recursive: true, force: true }); mkdirSync(output);
 for (const file of readdirSync(root)) {
-  if (/\.(html|css)$/.test(file) || ['onboarding-schema.js', 'checkout-availability.js', 'support-form.js', 'pulse-results.js', 'affiliate.js'].includes(file))
+  if (/\.(html|css)$/.test(file) || ['onboarding-schema.js', 'checkout-availability.js', 'support-form.js', 'onboarding-v4.js', 'home.js', 'scenes.js', 'pages.js', 'app.js'].includes(file))
     copyFileSync(join(root, file), join(output, file));
 }
 cpSync(join(root, 'assets'), join(output, 'assets'), { recursive: true });

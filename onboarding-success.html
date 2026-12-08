@@ -33,10 +33,10 @@ h1{font-size:clamp(34px,5vw,54px);line-height:1.09;letter-spacing:-.045em;margin
 #error{color:#aa243f;font-size:14px;line-height:1.5;margin-top:14px}
 .foot{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 24px;margin-top:27px;font-size:13px;color:#81788f}.foot a{color:#736982}
 @media(max-width:650px){.shell{padding:23px 16px 45px}.topbar{margin-bottom:43px}.hero{margin-bottom:28px}.hero p{font-size:15px}.panel-head,.body{padding:22px}.steps{grid-template-columns:1fr}.step{padding:13px 15px}.actions{flex-direction:column;align-items:stretch}.primary,.secondary{text-align:center;width:100%}}
-</style><link rel="stylesheet" href="site-footer.css?v=20261126-1">
+</style><link rel="stylesheet" href="onboarding-v4.css?v=2">
 </head>
-<body><div class="shell">
-<header class="topbar"><a href="/" class="brand" aria-label="PULSE Startseite"><span class="brand-badge" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2"/></svg></span><span>PULSE</span></a><a class="back" href="/">Zur Website</a></header>
+<body class="obs"><div class="shell">
+<header class="topbar"><a href="index.html" class="brand" aria-label="PULSE Startseite"><span class="brand-badge" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2"/></svg></span><span>PULSE</span></a><a class="back" href="index.html">Zur Website</a></header>
 <main>
 <section class="hero"><div class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><div class="eyebrow">PULSE Personal</div>
 <h1 id="headline">Wir prüfen deine Mitgliedschaft.</h1>
@@ -44,17 +44,23 @@ h1{font-size:clamp(34px,5vw,54px);line-height:1.09;letter-spacing:-.045em;margin
 <section class="panel"><div class="panel-head"><h2>Deine Mitgliedschaft</h2><span class="pill" id="state">In Prüfung</span></div>
 <div class="body"><p id="status" role="status" aria-live="polite">Zahlungsstatus wird abgerufen …</p>
 <div class="steps" id="steps" hidden><div class="step"><div class="step-num">01 · ERLEDIGT</div><strong>Angaben erhalten</strong><small>Dein Fragebogen ist sicher bei uns angekommen.</small></div><div class="step"><div class="step-num">02 · JETZT</div><strong>Dein Plan entsteht</strong><small>Dein Coach erstellt deinen Trainings- und Ernährungsplan aus deinen Angaben.</small></div><div class="step"><div class="step-num">03 · LOSLEGEN</div><strong>Zugang per WhatsApp</strong><small>Sobald dein Plan bereit ist, bekommst du eine WhatsApp mit deinem persönlichen Zugang zur PULSE-App.</small></div></div>
-<div class="actions"><a id="confirmation" class="secondary" hidden>Vertragsbestätigung speichern</a><button class="primary" type="button" id="portal" hidden>Mitgliedschaft verwalten</button><button class="secondary" type="button" id="trial-cancel" hidden>Gratis-Test kündigen</button><a class="secondary" href="/">Zur Startseite</a></div>
-<div id="error" role="alert"></div><p class="fine">Deine Mitgliedschaft kostet CHF 98 pro Monat und verlängert sich monatlich. Du kannst sie zum Ende der laufenden Abrechnungsperiode kündigen. Deine Zahlungsmethode und Kündigung verwaltest du über das Stripe-Kundenportal – auch später jederzeit über <a href="/abo-kuendigen.html">Abo kündigen</a>.</p>
+<div class="actions"><a id="confirmation" class="secondary" hidden>Vertragsbestätigung speichern</a><button class="primary" type="button" id="portal" hidden>Mitgliedschaft verwalten</button><button class="secondary" type="button" id="trial-cancel" hidden>Gratis-Test kündigen</button><a class="secondary" href="index.html">Zur Startseite</a></div>
+<div id="error" role="alert"></div><p class="fine">Deine Mitgliedschaft kostet CHF 98 pro Monat und verlängert sich monatlich. Du kannst sie zum Ende der laufenden Abrechnungsperiode kündigen. Deine Zahlungsmethode und Kündigung verwaltest du über das Stripe-Kundenportal – auch später jederzeit über <a href="abo-kuendigen.html">Abo kündigen</a>.</p>
 </div></section></main>
-<footer id="pulse-footer" aria-label="PULSE Seiteninformationen">
-  <div class="pulse-footer-inner">
-    <div class="pulse-footer-top"><a class="pulse-footer-brand" href="personal-v4.html" aria-label="PULSE Startseite"><span class="pulse-footer-badge"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span>PULSE</a><p>Dein Ziel. Dein Plan. Tägliche Begleitung über Chat und App.</p></div>
-    <nav class="pulse-footer-links" aria-label="PULSE Seiten und Rechtliches"><a href="personal-v4.html">Für Privatkunden</a><a href="unternehmen.html">Für Unternehmen</a><a href="affiliate.html">Partnerprogramm</a><a href="personal-v4.html#app-download">App-Vorschau</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGBs</a><a href="disclaimer.html">Gesundheits-/KI-Hinweis</a><a href="abo-kuendigen.html">Abo kündigen</a><a href="widerruf.html">Widerruf</a><a href="kontakt.html">Kontakt &amp; Support</a></nav>
-    <p class="pulse-footer-copyright">© 2026 10X Group GmbH</p>
+
+</div><footer class="sfoot">
+  <div class="wrap">
+    <div class="sfoot__in">
+      <div><a href="index.html" class="brand"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span>PULSE</a><p>Results as a Service.<br>Dein persönlicher Health Coach mit App.</p></div>
+      <nav class="sfoot__nav" aria-label="Weitere Seiten">
+        <div><b>PULSE</b><a href="index.html">Für Privatkunden</a><a href="unternehmen.html">Für Unternehmen</a><a href="affiliate.html">Partnerprogramm</a><a href="index.html#app-download">App-Download</a></div>
+        <div><b>Rechtliches</b><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a><a href="disclaimer.html">Gesundheits- &amp; KI-Hinweis</a></div>
+        <div><b>Service</b><a href="abo-kuendigen.html">Abo kündigen</a><a href="widerruf.html">Widerruf</a><a href="kontakt.html">Kontakt &amp; Support</a></div>
+      </nav>
+    </div>
+    <small>© 2026 10X Group GmbH · Ulmenstrasse 11 · 9000 St. Gallen</small>
   </div>
-</footer>
-</div><script>
+</footer><script>
 (async()=>{
  const params=new URLSearchParams(location.search),id=params.get('session_id'),lang=params.get('lang')||'de';
  const copy={
