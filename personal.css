@@ -8,9 +8,11 @@
 .example h3{font:600 clamp(30px,3vw,44px)/1.08 var(--disp);margin:18px 0 14px;letter-spacing:-.045em;text-wrap:balance}
 .example p,.week-note{color:#504d5e;font-size:17px;line-height:1.55}
 .week-note{margin-top:8px}
-.dl .app-actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px;justify-content:flex-start}
-.apple-download,.apple-download img{display:block}
-.apple-download:focus-visible{outline:2px solid white;outline-offset:4px}
+.dl .app-actions{display:flex;flex-flow:column nowrap;align-items:flex-start;gap:18px}
+.download-badges{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,3.365fr);width:min(100%,318px);gap:12px}
+.download-badges a{display:flex;align-items:center;min-height:44px}
+.download-badges img{display:block;width:100%;height:auto}
+.download-badges a:focus-visible{outline:2px solid white;outline-offset:4px}
 .how-start{margin:48px 0 32px}
 .how-start h3{font:600 clamp(24px,2.4vw,32px)/1.15 var(--disp);letter-spacing:-.03em}
 .how-start ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:24px;list-style:none;counter-reset:steps}
@@ -20,7 +22,8 @@
 .how-start p{margin-top:6px;font-size:15px;line-height:1.5;color:var(--mut)}
 .how-start+.pricegrid{margin-top:0}
 @media(max-width:830px){.how-start ol{grid-template-columns:1fr;gap:16px}.how-start{margin-top:32px}}
-@media(max-width:640px){.dl .app-actions{justify-content:center}}
+@media(max-width:640px){.dl .app-actions{align-items:center}.download-badges{gap:9px}}
+@media(max-width:359px){.dl .app-actions{max-width:calc(100vw - 84px)}}
 #mehrwert{padding-top:44px}
 #mehrwert .vs{margin-top:42px}
 #mehrwert .sub{max-width:685px}
