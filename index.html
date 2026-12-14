@@ -10,6 +10,8 @@
 <link rel="preload" href="assets/fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="personal.css">
+<meta name="robots" content="noindex,nofollow">
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt</a>
@@ -48,6 +50,7 @@
       <!-- Hero-Text -->
       <div class="el hcopy" id="hcopy">
         <span class="pill hfade"><span class="d"></span>Personal Health Coaching · Results as a Service</span>
+        <svg class="mobile-beat" viewBox="0 0 288 36" fill="none" aria-hidden="true" focusable="false"><path d="M2 21H94l6-3 5 3h7l8-10 7 15 9-24 10 32 8-16 6 3h7l5-3 5 3h109"/><path class="mobile-beat__trace" pathLength="100" d="M2 21H94l6-3 5 3h7l8-10 7 15 9-24 10 32 8-16 6 3h7l5-3 5 3h109"/></svg>
         <h1 class="h-hero" id="hh"><span class="l1">Deine Ziele.</span><span class="l2" id="lit" aria-label="Endlich umgesetzt.">Endlich umgesetzt.</span></h1>
         <p class="lead hfade">PULSE ist dein persönlicher Health Coach. Er kennt deinen Plan, <b>meldet sich jeden Tag</b> und führt dich durch Training, Ernährung und Erholung – bis dein Ergebnis da ist.</p>
         <div class="ctas hfade"><a class="btn btn--v" href="onboarding.html?flow=trial">7 Tage kostenlos testen</a><a class="btn btn--ghost" href="unternehmen.html">Für Unternehmen</a><small>Danach CHF 98 / Monat · monatlich kündbar</small></div>
@@ -103,6 +106,7 @@
           </div>
           <div class="chap" data-c="2">
             <span class="st">Heute · 18:40</span>
+            <div class="m i exercise-msg" data-a="0"><b>Übungsvideo · Bankdrücken</b><video id="chatBench" src="assets/bench.mp4" poster="assets/bench.webp" muted loop playsinline preload="metadata" aria-label="Bankdrücken mit der Langhantel"></video></div>
             <div class="m o" data-a="0"><div class="voice"><span class="pl"></span><span class="wv"></span><small>0:06</small></div></div>
             <div class="m i" data-a=".4">Notiert: <b>Bankdrücken 3 × 10 mit 62,5 kg</b>. Das sind +2,5 kg seit Programmstart. Noch 2 Übungen.<span class="ok">✓ Satz 3 im Workout gespeichert</span></div>
             <div class="m o" data-a=".75">Läuft heute</div>
@@ -135,8 +139,20 @@
 <!-- ============ AKT 2 ============ -->
 <section class="sec" id="warum" style="padding-top:140px">
   <div class="wrap">
-    <p class="eyebrow">Warum PULSE</p>
-    <p class="stmt" id="stmt">PULSE ist kein Chatbot. PULSE ist dein persönliches Erfolgsteam für Gesundheit und Fitness – jeden Tag an deiner Seite, bis dein Ergebnis da ist.</p>
+    <p class="eyebrow">Dein Alltag mit PULSE</p>
+    <p class="stmt" id="stmt">Du weisst, was du tun solltest. PULSE hilft dir, es auch zu tun.</p>
+    <div class="everyday reveal">
+     <div class="choices" role="group" aria-label="Beispiel aus deinem Alltag">
+      <button type="button" aria-pressed="true">Mir fehlt heute die Zeit.</button>
+      <button type="button" aria-pressed="false">Ich esse oft unterwegs.</button>
+      <button type="button" aria-pressed="false">Ich habe schlecht geschlafen.</button>
+     </div>
+     <div class="example" aria-live="polite">
+      <div><small>Beispiel · Training</small><h3>20 Minuten statt ausfallen lassen.</h3><p>Dein Termin dauert länger? Sag PULSE, wie viel Zeit dir bleibt. Dein Coach schlägt dir eine kürzere Einheit vor.</p></div>
+      <div hidden><small>Beispiel · Ernährung</small><h3>Ein Foto statt einer Tabelle.</h3><p>Fotografiere dein Mittagessen. PULSE schätzt die Nährwerte und zeigt dir, was für deinen Tag noch fehlt.</p></div>
+      <div hidden><small>Beispiel · Erholung</small><h3>Heute darf es leichter sein.</h3><p>Erzähl PULSE, wie du dich fühlst. Dein Coach berücksichtigt deine Erholung und schlägt dir zum Beispiel einen Spaziergang statt eines intensiven Trainings vor.</p></div>
+     </div>
+    </div>
     <div class="why">
       <figure class="why__img reveal"><img src="assets/morning.jpg" alt="Frau dehnt sich am Morgen vor einem Fenster mit Blick auf See und Berge, das Handy in der Hand" id="parallax">
         <div class="why__n n1"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span><div><b>PULSE · 07:30</b>Guten Morgen Marco. Deine Erholung ist sehr gut – heute Brust &amp; Schulter.</div></div>
@@ -149,13 +165,6 @@
         <div class="tm tm--re reveal"><div class="tm__top"><span class="tm__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg></span><em>70 % bereit</em></div><b>Erholung</b><p>Achtet auf Schlaf und plant das Training danach.</p></div>
         <div class="tm tm--lo reveal"><div class="tm__top"><span class="tm__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></span><em>4 / 6 im Bereich</em></div><b>Longevity</b><p>Ordnet Laborwerte verständlich ein. Ohne Diagnose.</p></div>
       </div>
-    </div>
-    <div class="vs reveal">
-      <div class="vs__h"><span></span><b>Eine normale App</b><b class="p"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span>PULSE</b></div>
-      <div class="vs__r"><span>Dranbleiben</span><p>Du musst selbst daran denken.</p><p class="p">PULSE meldet sich von selbst.</p></div>
-      <div class="vs__r"><span>Daten</span><p>Zeigt dir Zahlen und Kurven.</p><p class="p">Sagt dir, was heute zählt.</p></div>
-      <div class="vs__r"><span>Plan</span><p>Ein Plan für alle.</p><p class="p">Passt sich jeden Tag an dich an.</p></div>
-      <div class="vs__r"><span>Erfassen</span><p>Du pflegst Tabellen für die App.</p><p class="p">Ein Foto oder eine Sprachnachricht genügt.</p></div>
     </div>
   </div>
 </section>
@@ -188,7 +197,23 @@
     <h2 class="h2 reveal">Alles an einem Ort.<br><span>Immer synchron mit deinem Coach.</span></h2>
     <div class="bento">
       <div class="tile tile--big reveal"><h3>Heute</h3><p>Ein Blick genügt: was ansteht, wie erholt du bist und was dir noch fehlt.</p><div class="mini"><div class="ph ph--app"><span class="ph__isl"></span><div class="ph__scr"><img class="on" src="assets/app-dark/heute.webp" alt="PULSE-App: Heute-Ansicht mit Begrüssung, Training starten und vier Tageskreisen" loading="lazy"></div></div></div></div>
-      <div class="tile reveal"><span class="tag tag--tr">Training</span><h3>Dein Plan, Satz für Satz</h3><p>Übungen mit Videos, Gewichte und Fortschritt.</p><div class="mini"><div class="ph ph--app"><span class="ph__isl"></span><div class="ph__scr"><img class="on" src="assets/app-dark/training.webp" alt="PULSE-App: Trainingsübersicht mit Wochenring 2 von 4 Einheiten" loading="lazy"></div></div></div></div>
+      <div class="tile reveal training-demo"><span class="tag tag--tr">Training</span><h3>Dein Plan mit Übungsvideos</h3>
+       <p>Tippe auf Bankdrücken und schau dir die Bewegung an.</p>
+       <div class="mini"><div class="ph ph--app"><span class="ph__isl"></span><div class="ph__scr">
+       <div class="workout-ui">
+        <div class="plan-view">
+         <small>TRAININGSPLAN</small><strong>Brust &amp; Schulter</strong>
+         <button class="open-set" aria-label="Bankdrücken: Übungsvideo öffnen"><span class="playmark">▶</span><span>Bankdrücken<small>3 Sätze · 8–10 Wdh.</small></span><span>›</span></button>
+         <div class="next-set">Schrägbankdrücken<small>Kurzhantel · 17,5 kg</small></div>
+        </div>
+        <div class="set-view" hidden>
+         <button class="back-set" aria-label="Zurück zum Trainingsplan">‹ <span>Trainingsplan</span></button>
+         <strong>Bankdrücken</strong>
+       <!-- Beispielclip: https://www.pexels.com/video/a-man-laying-on-a-bench-with-a-barbell-20672105/ -->
+         <button class="set-film" aria-label="Beispielvideo abspielen"><video id="tileBench" src="assets/bench.mp4" poster="assets/bench.webp" muted loop playsinline preload="metadata"></video></button>
+         <div class="set-stats">3 Sätze · 8–10 Wdh. · 62,5 kg</div>
+        </div>
+       </div></div></div></div></div>
       <div class="tile reveal"><span class="tag tag--er">Ernährung</span><h3>Per Foto, Sprache oder Text</h3><p>Kalorien und Makros, ohne Tabellen zu pflegen.</p><div class="mini"><div class="ph ph--app"><span class="ph__isl"></span><div class="ph__scr"><img class="on" src="assets/app-dark/ernaehrung.webp" alt="PULSE-App: Ernährung mit Tagesring 1'640 von 2'100 kcal" loading="lazy"></div></div></div></div>
       <div class="tile reveal"><span class="tag tag--re">Erholung</span><h3>Schlaf und Bereitschaft</h3><p>PULSE plant dein Training passend zu deiner Erholung.</p><div class="mini"><div class="ph ph--app"><span class="ph__isl"></span><div class="ph__scr"><img class="on" src="assets/app-dark/recovery.webp" alt="PULSE-App: Erholung mit Bereitschaft 70 Prozent" loading="lazy"></div></div></div></div>
       <div class="tile tile--dark reveal"><span class="tag tag--lo">Longevity</span><h3>Laborwerte verständlich</h3><p>Befund hochladen, PULSE ordnet ein. Ohne Diagnose.</p><div class="mini"><div class="ph ph--app"><span class="ph__isl"></span><div class="ph__scr"><img class="on" src="assets/app-dark/longevity.webp" alt="PULSE-App: Longevity mit 4 von 6 Werten im Referenzbereich" loading="lazy"></div></div></div></div>
@@ -203,12 +228,10 @@
         <p class="eyebrow">PULSE für dein Smartphone</p>
         <h2 class="h2" id="dl-title">Dein Coach.<br><span>Immer dabei.</span></h2>
         <p class="dl__lead">Chat und App greifen ineinander. Training, Ernährung und Fortschritt hast du jederzeit auf deinem iPhone oder Android-Smartphone.</p>
-        <div class="dl__stores" aria-label="App-Downloads">
-          <div class="store" aria-label="App Store für iPhone, Download-Link folgt"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.88 1.15 9.13.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.65zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg><span><small>Bald im</small><b>App Store</b></span></div>
-          <div class="store" aria-label="Google Play für Android, Download-Link folgt"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34d399" d="M3.6 2.3 13.4 12l-9.8 9.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1z"/><path fill="#60a5fa" d="m16.7 8.7-3.3 3.3-9.8-9.7c.2-.1.5-.1.8 0l12.3 6.4z"/><path fill="#f87171" d="m16.7 15.3-12.3 6.4c-.3.1-.6.1-.8 0l9.8-9.7 3.3 3.3z"/><path fill="#fbbf24" d="m20.4 13.2-3.7 2.1-3.3-3.3 3.3-3.3 3.7 2.1c.9.5.9 1.9 0 2.4z"/></svg><span><small>Bald bei</small><b>Google Play</b></span></div>
+        <p class="dl__note">Für iPhone und Android. Nach der Anmeldung erhältst du die Einladung zu deinem persönlichen Coaching mit Zugang zur App.</p>
+        <div class="ctas app-actions" style="margin-top:30px"><a class="btn btn--v" href="onboarding.html?flow=trial">7 Tage kostenlos testen</a>
+          <a class="apple-download" href="https://apps.apple.com/ch/app/pulse-coaching/id6841994896" target="_blank" rel="noopener noreferrer"><img src="assets/app-store-de.svg" width="150" height="50" alt="PULSE Coaching im App Store laden"></a>
         </div>
-        <p class="dl__note">Die Download-Links werden hier aktiviert, sobald PULSE in den Stores freigegeben ist. Bis dahin erhältst du deinen App-Zugang direkt nach dem Onboarding.</p>
-        <div class="ctas" style="margin-top:30px"><a class="btn btn--v" href="onboarding.html?flow=trial">7 Tage kostenlos testen</a></div>
       </div>
       <div class="dl__vis" aria-hidden="true">
         <div class="dl__halo"></div>
@@ -230,10 +253,32 @@
   </div>
 </section>
 
+<section class="sec" id="mehrwert">
+  <div class="wrap">
+    <p class="eyebrow reveal">Deine persönliche Begleitung</p>
+    <h2 class="h2 reveal">Du bekommst nicht einfach einen Plan.<br><span>Du bekommst tägliche Begleitung.</span></h2>
+    <p class="sub reveal">Dein Training, deine Ernährung, deine Erholung und deine Fortschritte gehören zusammen. PULSE verbindet alles und hilft dir jeden Tag bei der Umsetzung.</p>
+    <div class="vs reveal">
+      <div class="vs__h"><span></span><b>Nur erfassen</b><b class="p"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span>PULSE</b></div>
+      <div class="vs__r"><span>Dranbleiben</span><p>Du musst selbst daran denken.</p><p class="p">PULSE meldet sich von selbst.</p></div>
+      <div class="vs__r"><span>Daten</span><p>Du siehst deine Messwerte.</p><p class="p">Sagt dir, was heute zählt.</p></div>
+      <div class="vs__r"><span>Plan</span><p>Du hältst deinen Plan fest.</p><p class="p">Passt sich jeden Tag an dich an.</p></div>
+      <div class="vs__r"><span>Erfassen</span><p>Du trägst jede Mahlzeit ein.</p><p class="p">Ein Foto oder eine Sprachnachricht genügt.</p></div>
+    </div>
+  </div>
+</section>
 <section class="sec" id="preis" style="padding-top:60px">
   <div class="wrap">
     <p class="eyebrow reveal">Mitgliedschaft</p>
     <h2 class="h2 reveal">Ein Preis.<br><span>Alles drin.</span></h2>
+    <div class="how-start reveal">
+      <h3>So einfach startest du</h3>
+      <ol>
+        <li><b>Profil erstellen</b><p>Erzähle PULSE von deinen Zielen und deinem Alltag.</p></li>
+        <li><b>Coaching erhalten</b><p>Dein persönlicher Plan wird vorbereitet und du erhältst deinen App-Zugang.</p></li>
+        <li><b>7 Tage kostenlos testen</b><p>Heute keine Abbuchung. Dein Test beginnt erst, wenn dein Zugang bereitsteht.</p></li>
+      </ol>
+    </div>
     <div class="pricegrid">
       <div class="price reveal">
         <p class="nm"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span>PULSE Personal</p>
@@ -245,10 +290,12 @@
         <p class="fine">Heute keine Abbuchung. Die 7 Tage beginnen, sobald dein Coaching-Zugang bereitsteht. Vor Testende kündbar, danach CHF 98 pro Monat, monatlich kündbar. Es gelten die <a href="agb.html" style="text-decoration:underline">AGB</a>.</p>
       </div>
       <div class="start reveal">
-        <h3>So startest du</h3>
-        <div class="stp"><span>1</span><div><b>Kostenlos starten</b><p>Onboarding ausfüllen und Zahlungsmethode sicher über Stripe hinterlegen. Heute keine Abbuchung.</p></div></div>
-        <div class="stp"><span>2</span><div><b>Profil erstellen</b><p>Ziele, Alltag und Vorlieben. Daraus entsteht dein persönlicher Plan.</p></div></div>
-        <div class="stp"><span>3</span><div><b>7 Tage testen</b><p>PULSE meldet sich im Messenger deiner Wahl, deine App ist eingerichtet. Ab dann laufen deine 7 kostenlosen Tage.</p></div></div>
+        <h3>Deine 7 Tage mit PULSE</h3>
+        <p class="week-note">So könnte deine erste Woche aussehen.</p>
+        <div class="stp"><span>1</span><div><b>Dein erster Tag</b><p>Du bekommst deinen Plan und lernst deinen Coach auf WhatsApp oder Telegram kennen.</p></div></div>
+        <div class="stp"><span>2–3</span><div><b>Im Alltag ausprobieren</b><p>Schick ein Foto vom Mittagessen oder sprich nach dem Training deine Sätze und Gewichte ein.</p></div></div>
+        <div class="stp"><span>4–6</span><div><b>Den Plan anpassen</b><p>Ändert sich dein Tagesablauf? Sag PULSE, wann du Zeit hast, und probiere eine Alternative aus.</p></div></div>
+        <div class="stp"><span>7</span><div><b>Deine Woche anschauen</b><p>Was hat dir geholfen? Prüfe vor Ablauf des Tests, ob du weitermachen möchtest. Ohne Kündigung läuft dein Abo kostenpflichtig weiter.</p></div></div>
       </div>
     </div>
   </div>
@@ -259,6 +306,8 @@
     <div><p class="eyebrow reveal">FAQ</p><h2 class="h2 reveal">Häufige<br><span>Fragen.</span></h2></div>
     <div class="reveal">
       <details open><summary>Warum PULSE statt einer normalen Fitness-App?</summary><p>Eine Fitness-App zeigt dir Pläne und Daten. PULSE kennt deinen Plan, meldet sich von selbst, reagiert auf deinen Alltag und hilft dir, konsequent dranzubleiben. Chat und App gehören zusammen.</p></details>
+      <details><summary>Schreibt mir ein Mensch oder eine KI?</summary><p>PULSE ist ein KI-gestützter digitaler Coach. Antworten, Check-ins und Vorschläge können automatisch entstehen. Hinter dem Chat sitzt nicht rund um die Uhr ein menschlicher Trainer. Mehr dazu im <a href="disclaimer.html">Gesundheits- und KI-Hinweis</a>.</p></details>
+      <details><summary>Muss ich jeden Tag alles eintragen?</summary><p>Du kannst mit einem kurzen Check-in, einem Foto oder einer Sprachnachricht beginnen. Je mehr PULSE über deinen Tag weiss, desto besser lassen sich die Vorschläge auf dich abstimmen.</p></details>
       <details><summary>Schreibt mir PULSE wirklich von sich aus?</summary><p>Ja. Proaktive Check-ins, Erinnerungen und kurze Rückfragen sind der Kern von PULSE. Sie richten sich nach deinen Zielen und deinem Plan.</p></details>
       <details><summary>Was bekomme ich für CHF 98 im Monat?</summary><p>Deinen digitalen PULSE-Coach über WhatsApp oder Telegram sowie die PULSE-App mit Trainingsplan, Übungsvideos, Ernährungszielen, Tracking und Wochenreports. Der verbindliche Leistungsumfang steht in den Mitgliedschaftsbedingungen.</p></details>
       <details><summary>Brauche ich ein Fitnessstudio oder einen Personal Trainer?</summary><p>Nein. Du kannst PULSE Personal direkt als Privatperson nutzen, unabhängig von einem Fitnessstudio.</p></details>
@@ -266,24 +315,6 @@
       <details><summary>Wie funktionieren die 7 kostenlosen Tage?</summary><p>Du hinterlegst im Onboarding deine Zahlungsmethode, abgebucht wird nichts. Die 7 Tage beginnen erst, wenn dein Coaching-Zugang bereitsteht. Kündigst du vor Testende, zahlst du nichts. Danach kostet PULSE CHF 98 pro Monat. Der Test gilt einmal pro Person.</p></details>
       <details><summary>Wie kündige ich?</summary><p>Während des Tests jederzeit vor Testende, danach monatlich – per E-Mail oder über dein <a href="abo-kuendigen.html" style="text-decoration:underline">Abo-Portal</a>.</p></details>
     </div>
-  </div>
-</section>
-
-<section class="sec" id="business" style="padding-top:40px">
-  <div class="wrap bizgrid">
-    <div class="biz reveal"><img src="assets/business.jpg" alt="Kolleginnen und Kollegen in einem hellen Büro, eine Frau schaut lächelnd auf ihr Handy" loading="lazy"><div class="in">
-      <p class="eb2">PULSE für Unternehmen</p>
-      <h3>Gesunde Teams.<br><span>Jeden Tag begleitet.</span></h3>
-      <p>Biete PULSE deinen Mitarbeitenden an: persönliche Begleitung für Bewegung, Ernährung und Erholung, direkt im Messenger. Leistungsumfang, Preise und Datenbearbeitung klären wir individuell mit dir.</p>
-      <div class="tags"><span>Betriebliches Gesundheitsmanagement</span><span>Teams jeder Grösse</span><span>Schweizer Anbieter</span></div>
-      <div class="bizcta"><a class="btn btn--white" href="https://cal.com/ken-buser-nyfsfe/pulse-demo" target="_blank" rel="noopener">Demo-Call buchen</a><a class="bizlnk" href="unternehmen.html">Mehr für Unternehmen →</a></div>
-    </div></div>
-    <div class="partner reveal"><div class="in" style="display:flex;flex-direction:column;height:100%">
-      <p class="eyebrow">Partnerprogramm</p>
-      <h3>Empfiehl PULSE.<br><span>Verdiene mit.</span></h3>
-      <p>Für Creator, Communities und Podcasts: Teile deinen persönlichen Link und erhalte eine Provision für vermittelte Mitgliedschaften.</p>
-      <a class="btn btn--ink" href="affiliate.html">Partner werden →</a>
-    </div></div>
   </div>
 </section>
 
@@ -302,7 +333,7 @@
     <div class="foot__in">
       <div><a href="#top" class="brand"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span>PULSE</a><p>Results as a Service.<br>Dein persönlicher Health Coach mit App.</p></div>
       <nav class="foot__nav" aria-label="Weitere Seiten">
-        <div><b>PULSE</b><a href="index.html">Für Privatkunden</a><a href="unternehmen.html">Für Unternehmen</a><a href="affiliate.html">Partnerprogramm</a><a href="#app-download">App-Download</a></div>
+        <div><b>PULSE</b><a href="index.html">Für Privatkunden</a><a href="unternehmen.html">Für Unternehmen</a><a href="affiliate.html">Partnerprogramm</a><a href="#app-download">App-Zugang</a></div>
         <div><b>Rechtliches</b><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a><a href="disclaimer.html">Gesundheits- &amp; KI-Hinweis</a></div>
         <div><b>Service</b><a href="abo-kuendigen.html">Abo kündigen</a><a href="widerruf.html">Widerruf</a><a href="kontakt.html">Kontakt &amp; Support</a></div>
       </nav>
@@ -314,5 +345,52 @@
 <a class="sticky" id="sticky" href="onboarding.html?flow=trial"><span>PULSE 7 Tage kostenlos</span><b>Testen</b></a>
 
 <script src="home.js"></script>
+<script>
+const examples=document.querySelectorAll('.example>div');
+const picks=document.querySelectorAll('.choices button');
+picks.forEach((button,i)=>button.onclick=()=>picks.forEach((item,j)=>{
+ item.setAttribute('aria-pressed',i===j);
+ examples[j].hidden=i!==j;
+}));
+const motion=matchMedia('(prefers-reduced-motion:reduce)');
+const clip=document.getElementById('chatBench'),demo=document.getElementById('tileBench');
+const card=document.querySelector('.training-demo'),preview=card.querySelector('.set-view'),overview=card.querySelector('.plan-view');
+const openSet=card.querySelector('.open-set'),backSet=card.querySelector('.back-set'),film=card.querySelector('.set-film');
+function playIfVisible(v,ok){
+ if(!ok||document.hidden||motion.matches)v.pause();
+ else v.play().catch(()=>{});
+}
+let inStory=false,inCard=false;
+const scene=clip.closest('.chap');
+function syncClip(){playIfVisible(clip,inStory&&scene.classList.contains('on'))}
+new MutationObserver(syncClip).observe(scene,{attributes:true,attributeFilter:['class']});
+new IntersectionObserver(([e])=>{inStory=e.isIntersecting;syncClip()}).observe(clip);
+let timer,manual=false,paused=false;
+function syncDemo(){
+ clearTimeout(timer);
+ if(!inCard||document.hidden){demo.pause();return}
+ if(!preview.hidden&&!paused&&(!motion.matches||manual))demo.play().catch(()=>{});
+ else demo.pause();
+ if(!manual&&!motion.matches)timer=setTimeout(()=>showSet(preview.hidden,false),preview.hidden?3300:6900);
+}
+function showSet(detail,user){
+ manual=user;paused=false;overview.hidden=detail;preview.hidden=!detail;
+ if(detail)demo.currentTime=0;
+ if(user)(detail?backSet:openSet).focus({preventScroll:true});
+ syncDemo();
+}
+openSet.onclick=()=>showSet(true,true);
+backSet.onclick=()=>showSet(false,true);
+film.onclick=()=>{manual=true;paused=!demo.paused;syncDemo()};
+demo.onplaying=demo.onpause=()=>{
+ film.classList.toggle('playing',!demo.paused);
+ film.setAttribute('aria-label',demo.paused?'Beispielvideo abspielen':'Beispielvideo pausieren');
+};
+card.addEventListener('focusin',()=>{manual=true;clearTimeout(timer)});
+card.addEventListener('keydown',e=>{if(e.key==='Escape'&&!preview.hidden)showSet(false,true)});
+new IntersectionObserver(([e])=>{inCard=e.intersectionRatio>=.35;syncDemo()},{threshold:[0,.35]}).observe(card.querySelector('.mini'));
+document.addEventListener('visibilitychange',()=>{syncClip();syncDemo()});
+motion.addEventListener('change',()=>{syncClip();syncDemo()});
+</script>
 </body>
 </html>

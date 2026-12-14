@@ -75,63 +75,7 @@
     tabs.forEach(function(b,i){b.addEventListener('click',function(){var r=steps[i].getBoundingClientRect();w.scrollTo({top:w.scrollY+r.top-w.innerHeight*.2,behavior:RM?'auto':'smooth'})})});
   }
 
-  /* Ein Tag mit PULSE */
-  var day=$('#dayPlayer');
-  if(day){
-    var S=[
-      {t:'07:30',l:'Dein Tag beginnt',h:'Dein Tag.\nDein Fokus.',s:'Dein Coach kennt heute deine Prioritäten.',why:'Plant deinen Tag aus deinen Vorgaben.',wd:'Training, Ernährung und Erholung werden in konkrete Schritte übersetzt.',ev:'Tagesplan an Lisa gesendet',ed:'PULSE hat die wichtigsten Aufgaben und den Morgen-Check-in vorbereitet.',up:'Morgen-Check-in beantwortet · Fokus für heute gesetzt',
-       m:[['i','Guten Morgen, Lisa.<br><b>Hier ist dein Plan für heute:</b><br>17:30 – Unterkörpertraining<br>Ernährung nach deinem Ziel<br>Genug trinken &amp; Erholung beachten.<br><br>Wie war dein Schlaf?'],['o','7 Stunden, etwas müde, aber motiviert.'],['i','Perfekt. Wir starten heute kontrolliert. Ich melde mich später nochmal bei dir – du musst nicht an alles allein denken.']]},
-      {t:'10:30',l:'Foto vom Essen',h:'Ernährung.\nIn einem Foto.',s:'Eine Mahlzeit wird zum verständlichen Tracking-Vorschlag.',why:'Versteht, was du ihm zeigst.',wd:'Ein Foto reicht für eine Einschätzung – Mengen und Nährwerte bleiben korrigierbar.',ev:'Essensfoto analysiert',ed:'PULSE hat aus dem Foto einen geschätzten Eintrag vorbereitet.',up:'Mahlzeit nach deiner Bestätigung im Ernährungstagebuch erfasst',
-       m:[['i','Kleiner Ernährungs-Check-in. Zeig mir dein Essen per Foto.'],['o','pic:assets/biz/food.webp:Mahlzeit'],['i','Sieht nach <b>Lachs, Avocado &amp; Salat</b> aus. Soll ich den geschätzten Eintrag speichern?'],['o','Ja, passt.'],['i','Erfasst. Deine App ist aktualisiert.']]},
-      {t:'13:00',l:'Voice statt tippen',h:'Sag es einfach.\nPULSE hört zu.',s:'Voice-Nachricht statt tippen oder Formulare ausfüllen.',why:'Versteht deine Sprachmemo im Kontext.',wd:'PULSE berücksichtigt Zeit, Energie und deinen Trainingsplan.',ev:'Training auf Zeitfenster abgestimmt',ed:'PULSE hat Lisas Sprachmemo im Kontext des Trainingsplans berücksichtigt.',up:'Kurze Trainingsvariante für heute vorgemerkt',
-       m:[['o','voice:0:11'],['i','Verstanden, Lisa. Danke fürs Update. Anstatt heute ausfallen zu lassen, können wir eine <b>20-Minuten-Variante</b> aus deinem Plan machen. Möchtest du sie?'],['o','Sehr gerne. Was ist dran?'],['i','Wir nehmen deine wichtigsten Übungen kompakt durch. Ich stelle dir die kurze Einheit bereit. Du bleibst auf Kurs.']]},
-      {t:'18:00',l:'Restaurant? Frag PULSE',h:'Restaurant?\nDein Plan kommt mit.',s:'Passende Entscheidung direkt aus einem Foto der Karte.',why:'Hilft dir im echten Leben entscheiden.',wd:'Deine Ziele gelten auch dann, wenn du unterwegs isst.',ev:'Restaurant-Menü berücksichtigt',ed:'PULSE hat auf die konkreten Optionen und Lisas Ernährungsziel Bezug genommen.',up:'Restaurant-Vorschlag gespeichert – noch nicht als Mahlzeit gebucht',
-       m:[['o','pic:assets/biz/menu.webp:Bin spontan essen. Was passt zu meinem Plan?'],['i','Ich schaue auf deine Vorgaben. Das <b>Wild Mushroom Risotto</b> ist eine Option auf der Karte; für dein Proteinziel würde ich nach einer passenden Ergänzung fragen. Soll ich dir die Auswahl merken?'],['o','Ja, danke. Ich entscheide gleich.']]},
-      {t:'19:15',l:'Training geschafft',h:'Du trainierst.\nPULSE bleibt dran.',s:'Fortschritt wird einfach dokumentiert.',why:'Fragt nach, ob es geklappt hat.',wd:'Wenn du aus dem Plan fällst, hilft PULSE, den nächsten Schritt zu finden.',ev:'Training im Verlauf erfasst',ed:'Lisa hat die Trainingseinheit bestätigt; PULSE dokumentiert den Fortschritt.',up:'Training erfolgreich dokumentiert – Wochenfortschritt aktualisiert',
-       m:[['i','Hey Lisa. Wie lief dein 20-Minuten-Workout?'],['o','Erledigt. Ich habe sogar alle Sätze geschafft.'],['i','Stark. Ich dokumentiere die Einheit als erledigt. Du hast jetzt <b>2 von 3</b> Trainings in dieser Woche geschafft.']]},
-      {t:'21:30',l:'Dein Tagesrückblick',h:'Dein Tag.\nDein Fortschritt.',s:'PULSE verbindet deine Updates mit dem nächsten Schritt.',why:'Denkt einen Schritt voraus.',wd:'Aus den kleinen Interaktionen wird ein zusammenhängender Coaching-Verlauf.',ev:'Tagesrückblick erstellt',ed:'PULSE fasst Umsetzung und offene Punkte verständlich zusammen.',up:'Tagesrückblick gespeichert · morgiger Fokus vorbereitet',
-       m:[['i','Starker Tag, Lisa.<br>Workout geschafft<br>Mahlzeit dokumentiert<br>Restaurant-Entscheidung begleitet<br><br>Wie fühlst du dich jetzt?'],['o','Gut, aber ziemlich erledigt.'],['i','Dann steht heute Erholung an. Ich erinnere dich morgen an deinen nächsten Schritt. Gute Nacht.']]}
-    ];
-    var list=$('#dayList'),chat=$('#dayChat'),hT=$('#dayTitle'),hS=$('#daySub'),why=$('#dayWhy'),wd=$('#dayWhyD'),ev=$('#dayEv'),ed=$('#dayEvD'),up=$('#dayUp'),cEv=$('#cEv'),cUp=$('#cUp'),info=$('#dayInfo'),pb=$('#dayPause');
-    var cur=0,run=0,timers=[],playing=true,visible=false,started=false;
-    list.innerHTML=S.map(function(s,i){return '<li><button type="button" data-i="'+i+'"><span>'+s.t+'</span>'+s.l+'</button></li>'}).join('');
-    var btns=$$('button',list);
-    btns.forEach(function(b,i){b.addEventListener('click',function(){go(i,true)})});
-    function clear(){timers.forEach(clearTimeout);timers=[]}
-    function later(f,ms){timers.push(setTimeout(f,ms))}
-    function bubble(x){
-      var who=x[0],c=x[1],el=d.createElement('div');
-      if(c.indexOf('pic:')===0){var p=c.split(':');el.className='m '+who+' pic';el.innerHTML='<img src="'+p[1]+'" alt="">'+'<span>'+p.slice(2).join(':')+'</span>'}
-      else if(c.indexOf('voice:')===0){el.className='m '+who;el.innerHTML='<div class="voice"><span class="pl"></span><span class="wv"></span><small>'+c.slice(6)+'</small></div>'}
-      else{el.className='m '+who;el.innerHTML=c}
-      return el;
-    }
-    function go(i,manual){
-      clear();cur=(i+S.length)%S.length;var s=S[cur],id=++run;
-      btns.forEach(function(b,j){b.classList.toggle('on',j===cur);b.classList.toggle('dn',j<cur);b.style.setProperty('--p','0%')});
-      info.classList.add('out');
-      later(function(){
-        hT.textContent=s.h;hS.textContent=s.s;why.textContent=s.why;wd.textContent=s.wd;ev.textContent=s.ev;ed.textContent=s.ed;up.textContent=s.up;
-        cEv.classList.remove('hit');cUp.classList.remove('hit');info.classList.remove('out');
-      },300);
-      chat.innerHTML='<p class="st">Heute · '+s.t+'</p>';
-      var t=500,total=0;
-      s.m.forEach(function(x,k){
-        if(x[0]==='i'){later(function(){if(id!==run)return;var ty=d.createElement('div');ty.className='m i typing';ty.innerHTML='<i></i><i></i><i></i>';chat.appendChild(ty);chat.scrollTop=chat.scrollHeight},t);t+=RM?0:900}
-        later(function(){if(id!==run)return;var ty=$('.typing',chat);if(ty)ty.remove();chat.appendChild(bubble(x));chat.scrollTop=chat.scrollHeight;if(k===0)cEv.classList.add('hit');if(k===s.m.length-1)cUp.classList.add('hit')},t);
-        t+=x[0]==='i'?1500:1000;
-      });
-      total=t+3400;
-      var st=Date.now(),b=btns[cur];
-      (function tick(){if(id!==run)return;var p=Math.min(1,(Date.now()-st)/total);b.style.setProperty('--p',(p*100)+'%');if(p<1&&playing)requestAnimationFrame(tick)})();
-      if(playing)later(function(){if(id===run)go(cur+1)},total);
-    }
-    pb.addEventListener('click',function(){playing=!playing;pb.textContent=playing?'Pause':'Abspielen';pb.setAttribute('aria-pressed',!playing);if(playing)go(cur+1);else clear()});
-    $('#dayNext').addEventListener('click',function(){go(cur+1,true)});
-    if('IntersectionObserver' in w){
-      new IntersectionObserver(function(es){es.forEach(function(e){visible=e.isIntersecting;if(visible&&!started){started=true;go(0)}})},{threshold:.25}).observe(day);
-    }else go(0);
-  }
+  /* Die B2B-Produktsequenz wird nur auf unternehmen.html geladen. */
 
   /* Dashboard-Hotspots */
   var dash=$('#dashHs');
@@ -238,7 +182,7 @@
     var FLY=[
       [['Trainingsplan','Satz für Satz geführt','tr'],['Ernährung','Per Foto erfasst','er'],['Tagesführung','Erinnerung um 17:30','ch'],['Recovery','Plan passt sich an','re']],
       [['Chat','Antwort rund um die Uhr','ch'],['Check-in','Schlaf und Energie am Abend','re'],['Frühwarnung','Kunde wird still','la'],['Coach','Eskalation an dich','bz']],
-      [['Wochenreport','Fortschritt schwarz auf weiss','bz'],['Fortschrittsfotos','Vorher und nachher','tr'],['Körperwerte','Gewicht und Körperfett','er'],['Labor','Werte verständlich erklärt','la']],
+      [['Wochenreport','Fortschritt schwarz auf weiss','bz'],['Fortschrittsfotos','Vorher und nachher','tr'],['Körperwerte','Gewicht und Körperfett','er'],['Check-ins','Rückmeldung an den Coach','la']],
       [['Premium-Betreuung','Als Zusatzpaket','bz'],['Shop im Chat · bald','Whey Protein · CHF 49','er'],['Check-ups','Über Partnerlabore','la'],['Skalierung','Mehr Kunden pro Coach','tr']]
     ];
     var POS=[[22,28],[78,28],[78,72],[22,72]];
@@ -275,7 +219,7 @@
            ['Bereitschaft','70 %','Training','Bleibt wie geplant'],
            ['Foto erkannt','etwa 450–550 kcal','Erfasst in','wenigen Sekunden'],
            ['Satz 3 von 3','62,5 kg × 10','Fortschritt','Landet in deinem Dashboard'],
-           ['Laborbefund','4 von 6 Werten im Bereich','Einordnung','Ohne Diagnose, mit Hinweis zum Arzt'],
+           ['Laborbefund','Persönliche Rückfrage','Medizinische Themen','Direkt an deinen Coach'],
            ['Digitaler Zwilling','Muskelmasse 36,1 kg','Prognose','In 12 Wochen und am Ziel'],
            ['Chat','Antwort aus echten Daten','Rund um die Uhr','Auch wenn du im Training stehst']];
     var first=true;

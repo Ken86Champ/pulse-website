@@ -4,102 +4,181 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PULSE Business – Bessere Ergebnisse. Treuere Kunden. Mehr Umsatz.</title>
-<meta name="description" content="PULSE Business für Fitnessstudios, Personal Trainer und Fitnessanbieter: persönliche Kundenbetreuung rund um die Uhr, weniger Kündigungen, mehr Kunden pro Coach und künftig eigener Marketplace.">
+<meta name="description" content="Betreue deine Kunden mit PULSE per Telegram und App. 30 Tage kostenlos mit bis zu 25 Kunden testen. Danach CHF 29 pro aktivem Kunden und Monat.">
 <meta name="theme-color" content="#fbfbfd">
 <link rel="preload" href="assets/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="home.css">
 <link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="assets/biz/studio.css">
+<link rel="stylesheet" href="studio-hero.css">
+<link rel="stylesheet" href="studio-business.css">
+<script defer src="studio-business.js"></script>
+<meta name="robots" content="noindex,nofollow">
 </head>
-<body class="pg">
+<body class="pg studio">
 <a class="skip" href="#main">Zum Inhalt</a>
 <header class="x-nav" id="nav">
   <div class="x-nav__in">
     <a href="#top" class="brand" aria-label="PULSE"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span>PULSE<span class="x-nav__tag">Business</span></a>
-    <nav class="x-nav__links" aria-label="Hauptnavigation"><a href="#wirkung">Vorteile</a><a href="#app">App</a><a href="#marketplace">Marketplace</a><a href="#tour">Produkttour</a><a href="#dashboard">Dashboard</a><a href="index.html">Für Privatkunden</a></nav>
-    <a class="btn btn--ink btn--sm" href="https://cal.com/ken-buser-nyfsfe/pulse-demo" target="_blank" rel="noopener">Demo-Call buchen</a>
+    <nav class="x-nav__links" aria-label="Hauptnavigation"><a href="#tag">Kundenerlebnis</a><a href="#vorteile">Vorteile</a><a href="#dashboard">Dashboard</a><a href="#preise">Preise</a><a href="#tour">Produkttour</a><a href="#marketplace">Marktplatz</a><a href="#faq">FAQ</a></nav>
+    <a class="btn btn--ink btn--sm" href="https://app.pulsecoach.ch/registrieren">30 Tage kostenlos testen</a>
     <button class="x-burger" id="burger" aria-label="Menü öffnen" aria-expanded="false"><i></i><i></i></button>
   </div>
 </header>
 <div class="x-menu" id="menu">
-  <a href="#wirkung">Vorteile</a><a href="#app">App</a><a href="#marketplace">Marketplace</a><a href="#tour">Produkttour</a><a href="#dashboard">Dashboard</a><a href="index.html">Für Privatkunden</a>
-  <a class="btn btn--v" href="https://cal.com/ken-buser-nyfsfe/pulse-demo" target="_blank" rel="noopener">Demo-Call buchen</a>
+  <a href="#tag">Kundenerlebnis</a><a href="#vorteile">Vorteile</a><a href="#dashboard">Dashboard</a><a href="#preise">Preise</a><a href="#tour">Produkttour</a><a href="#marketplace">Marktplatz</a><a href="#faq">FAQ</a>
+  <a class="btn btn--v" href="https://app.pulsecoach.ch/registrieren">30 Tage kostenlos testen</a>
 </div>
 <main id="main">
 <!-- HERO -->
-<section class="p-hero" id="top">
+<div id="runway"><section class="p-hero" id="top">
   <div class="p-aurora"></div>
   <div class="wrap bh">
     <div>
       <span class="pillx"><i></i>PULSE Business · Für Fitnessanbieter</span>
       <h1 class="p-h1 p-h1--bh p-h1--fit">Bessere Ergebnisse.<br>Treuere Kunden.<br><span class="gtext" style="white-space:nowrap">Mehr Umsatz.</span></h1>
       <p class="p-lead"><b>PULSE begleitet jeden deiner Kunden persönlich, rund um die Uhr.</b> Bei Training, Ernährung, Schlaf und Erholung. Deine Kunden erreichen mehr, bleiben länger und empfehlen dich weiter. Du betreust mehr Menschen, ohne mehr Stunden.</p>
-      <div class="ctas">
-        <a class="btn btn--v" href="https://cal.com/ken-buser-nyfsfe/pulse-demo" target="_blank" rel="noopener">Demo-Call buchen</a>
-        <a class="btn btn--ghost" href="#tour">Produkttour ansehen</a>
-      </div>
-      <p class="p-for">Für <span>Fitnessstudios</span><span>Personal Trainer</span><span>Fitnessdienstleister</span></p>
+      <div class="ctas"><a class="btn btn--v" href="https://app.pulsecoach.ch/registrieren">30 Tage kostenlos testen</a></div>
+      <p class="offer">Bis zu 25 Kunden · Keine Grundgebühr</p>
+      <p class="terms">Karte bei der Anmeldung hinterlegen. Abgerechnet wird erst nach dem Test.</p>
     </div>
-    <div class="bh__vis" aria-label="PULSE-Kunden-App und Dashboard, synchron">
-      <div class="bframe flt flt--b">
-        <div class="bframe__bar"><i></i><i></i><i></i><span>PULSE · Dein Überblick</span></div>
-        <div class="bframe__img"><img class="on" src="assets/biz/dashboard-heute.webp" alt="PULSE-Dashboard „Heute“ mit Briefing, Kennzahlen, Entscheidungen und Kundenmatrix – fiktive Beispieldaten"></div>
+    <div id="design" role="img" aria-label="Vier Beispielprofile senden Training, Ernährung, Rückfragen und Tagesberichte ins PULSE-Dashboard. Davor die dunkle Kunden-App.">
+     <div class="network">
+      <svg viewBox="0 0 100 110" fill="none" stroke="#a292ed" stroke-width=".29" stroke-linecap="round" aria-hidden="true">
+       <g class="rings" transform="translate(53 54)">
+        <circle r="59"/><circle r="50"/><circle r="41"/>
+       </g>
+       <path id="wire0" d="M12 9 C34 8 25 32 52 34" pathLength="100"/><use href="#wire0" class="signal" style="--n:0"/>
+       <path id="wire1" d="M80 5 C56 4 72 29 54 34" pathLength="100"/><use href="#wire1" class="signal" style="--n:1"/>
+       <path id="wire2" d="M55 98 C76 96 53 70 65 62" pathLength="100"/><use href="#wire2" class="signal" style="--n:2"/>
+       <path id="wire3" d="M96 101 C113 89 90 79 86 64" pathLength="100"/><use href="#wire3" class="signal" style="--n:3"/>
+      </svg>
+      <div style="--x:12;--y:9;--n:0"><img src="assets/p1.jpg" alt="">Training</div>
+      <div style="--x:80;--y:5;--n:1"><img src="assets/p3.jpg" alt="">Ernährung</div>
+      <div style="--x:55;--y:98;--n:2"><img src="assets/p2.jpg" alt="">Rückfrage</div>
+      <div style="--x:96;--y:101;--n:3"><img src="assets/p5.jpg" alt="">Tagesbericht</div>
+     </div>
+     <div id="board"><div><i></i><i></i><i></i></div><img src="assets/biz/dashboard-heute.webp" alt=""><img class="sync" src="assets/biz/d4-freigabe.webp" alt=""></div>
+     <div id="handset"><div><img src="assets/app-dark/heute.webp" alt=""><img class="sync" src="assets/app-dark/ernaehrung.webp" alt=""></div></div>
+    </div>
+  </div>
+</section></div>
+<section class="connections" aria-label="Anbindungen von PULSE">
+ <div class="wrap">
+  <p class="eyebrow">Das können deine Kunden mit PULSE verbinden</p>
+  <div class="connect-row">
+   <button type="button" class="prev-io" aria-label="Vorherige Anbindung">‹</button>
+   <div class="marks">
+    <button type="button" aria-pressed="true" aria-controls="io-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C9 18 2 13 2 7.8 2 2.2 9 1 12 6c3-5 10-3.8 10 1.8C22 13 15 18 12 21Z"/></svg>Apple Health</button>
+    <button type="button" aria-pressed="false" aria-controls="io-note">WHOOP</button>
+    <button type="button" aria-pressed="false" aria-controls="io-note">ŌURA</button>
+    <button type="button" aria-pressed="false" aria-controls="io-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12"/><path fill="white" d="M4 11.3 19 5.6l-2.6 13-6-4.5 5.2-5.3-7 4.3Z"/></svg>Telegram</button>
+   </div>
+   <button type="button" class="next-io" aria-label="Nächste Anbindung">›</button>
+  </div>
+  <p id="io-note" aria-live="polite">Mit Apple Health teilen deine Kunden ausgewählte Gesundheitsdaten mit PULSE.</p>
+ </div>
+</section>
+
+<!-- ============ AKT 1 · eine fixierte Szene ============ -->
+<section class="act1" id="tag" aria-label="So erleben deine Kunden PULSE">
+  <div class="stage" id="stage">
+    <div class="bg-light" id="bgLight"></div>
+    <div class="bg-glow" id="bgGlow"></div>
+    <div class="canvas" id="cv">
+
+      <!-- Pulslinie -->
+      <svg class="el pline" id="pline" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="plg" x1="0" x2="1"><stop offset="0" stop-color="#A6D78D" stop-opacity="0"/><stop offset=".22" stop-color="#A6D78D"/><stop offset=".48" stop-color="#79A9DB"/><stop offset=".72" stop-color="#A497EC"/><stop offset="1" stop-color="#5b34e6"/></linearGradient></defs><path d="M0 60H600l26-46 40 92 30-62 22 16H820" fill="none" stroke="url(#plg)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" pathLength="1"/><path class="beat" d="M0 60H600l26-46 40 92 30-62 22 16H820" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" pathLength="1"/><g class="dot"><circle class="rip" cx="820" cy="60" r="14" fill="#7a54ff" opacity=".18"/><circle cx="820" cy="60" r="5" fill="#5b34e6"/></g></svg>
+
+      <!-- Hero-Text -->
+      <div class="el hcopy" id="hcopy">
+        <span class="pill hfade"><span class="d"></span>Ein Tag mit PULSE</span>
+        <svg class="mobile-beat" viewBox="0 0 288 36" fill="none" aria-hidden="true" focusable="false"><path d="M2 21H94l6-3 5 3h7l8-10 7 15 9-24 10 32 8-16 6 3h7l5-3 5 3h109"/><path class="mobile-beat__trace" pathLength="100" d="M2 21H94l6-3 5 3h7l8-10 7 15 9-24 10 32 8-16 6 3h7l5-3 5 3h109"/></svg>
+        <h2 class="h-hero" id="hh"><span class="l1">Das erleben</span><span class="l2" id="lit" aria-label="deine Kunden.">deine Kunden.</span></h2>
+        <p class="lead hfade">Vom ersten Check-in bis zur Erholung am Abend. So begleitet PULSE deine Kunden zwischen den Terminen.</p>
+        <a class="story-skip hfade" href="#wirkung">Zur Studioansicht ↓</a>
       </div>
-      <div class="ph ph--app ph--sm flt" id="heroSync">
-        <span class="ph__isl"></span>
-        <div class="ph__scr">
-          <img class="on" src="assets/app/heute.webp" alt="PULSE-App: Heute">
-          <img src="assets/app/mahlzeit.webp" alt="PULSE-App: Mahlzeit erfassen">
-          <img src="assets/app/recovery.webp" alt="PULSE-App: Recovery">
-          <img src="assets/app/training.webp" alt="PULSE-App: Training">
+      <div class="el htrust hfade" id="htrust"><span class="scrollhint"><i></i>Scrollen</span></div>
+
+      <!-- Tages-Text -->
+      <div class="el dcopy" id="dcopy">
+        <p class="eb" id="dEb">Ein Tag mit PULSE</p>
+        <h2 id="dH">PULSE<span>startet deinen Tag.</span></h2>
+        <p class="ds" id="dDs"></p>
+        <ul class="tl" id="tl"></ul>
+      </div>
+      <div class="el prog" id="prog"></div>
+
+      <!-- App-Handy -->
+      <div class="el ph ph--app" id="storyApp" aria-hidden="true"><span class="ph__isl"></span><div class="ph__scr">
+        <img src="assets/app-dark/heute.webp" alt="" class="on" data-k="heute">
+        <img src="assets/app-dark/ernaehrung.webp" alt="" data-k="ernaehrung">
+        <img src="assets/app-dark/workout.webp" alt="" data-k="workout">
+        <img src="assets/app-dark/recovery.webp" alt="" data-k="recovery">
+        <img src="assets/app-dark/training.webp" alt="" data-k="training">
+        <img src="assets/app-dark/hrv.webp" alt="" data-k="hrv" decoding="async">
+        <img src="assets/app-dark/koerper.webp" alt="" data-k="koerper" decoding="async">
+        <div class="ntf" id="ntf"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span><div><b>PULSE</b><span id="ntfT">Training 18:00 eingeplant</span></div><small>jetzt</small></div>
+      </div></div>
+      <div class="el applabel" id="applabel"><i></i>In der Kunden-App: <b id="appName">Heute</b></div>
+
+      <!-- Ring -->
+      <div class="el ring" id="ring" aria-hidden="true">
+        <svg viewBox="0 0 640 640"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9a5ff"/><stop offset="1" stop-color="#6a3cff"/></linearGradient></defs><circle cx="320" cy="320" r="250" fill="none" stroke="rgba(255,255,255,.09)" stroke-width="2"/><circle id="arc" cx="320" cy="320" r="250" fill="none" stroke="url(#rg)" stroke-width="4" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" style="filter:drop-shadow(0 0 12px rgba(140,100,255,.7))"/></svg>
+      </div>
+      <div class="el rcopy" id="rcopy"><p class="eb">Results as a Service</p><h2>Deine Woche. <span>Dein Fortschritt.</span></h2></div>
+      <div class="el rcard" id="rcard"><div class="t"><i></i>Wochenübersicht</div><b id="rPct">0 %</b><em>Daten zusammengeführt</em><div class="bar"><i id="rBar"></i></div></div>
+      <div class="el rtip" id="rtip"><span class="rtip__k"><i></i><b id="rtK">Daten</b></span><p id="rtT">Aktivität, Schlaf und Check-ins an einem Ort.</p></div>
+      <div class="el goal" id="goal">Woche im Blick</div>
+
+      <!-- Chat-Handy -->
+      <div class="el ph ph--chat" id="chatph"><span class="ph__isl"></span><div class="ph__scr">
+        <div class="chd"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span><div><b>PULSE</b><small id="cst">online</small></div><span class="wa">Telegram</span></div>
+        <div class="chat" id="chat">
+          <div class="chap on" data-c="0">
+            <span class="st">Heute · 07:30</span>
+            <div class="m i" data-a="0">Guten Morgen Marco. Du hast 7 h 30 min geschlafen, deine Erholung ist sehr gut. Heute steht <b>Brust &amp; Schulter</b> an, ca. 50 min.</div>
+            <div class="m o" data-a=".35">Passt. Ich gehe um 18 Uhr</div>
+            <div class="m i" data-a=".65">Ist eingeplant. Ich erinnere dich um 17:30.<span class="tg">Plan aktualisiert</span></div>
+          </div>
+          <div class="chap" data-c="1">
+            <span class="st">Heute · 12:30</span>
+            <div class="m o pic" data-a="0"><img src="assets/meal.jpg" alt="Foto einer Bowl mit Poulet, Quinoa und Gemüse"><span>Mein Mittagessen</span></div>
+            <div class="m i" data-a=".5">Ich sehe Poulet, Quinoa und Gemüse. <b>Stimmt die Portion?</b> Du kannst meine Schätzung in der App anpassen.<span class="ok">Vorschlag in der App</span></div>
+          </div>
+          <div class="chap" data-c="2">
+            <span class="st">Heute · 18:40</span>
+            <div class="m o" data-a="0"><div class="voice"><span class="pl"></span><span class="wv"></span><small>0:06</small></div></div>
+            <div class="m i" data-a=".4">Notiert: <b>Bankdrücken 3 × 10 mit 62,5 kg</b>. Das sind +2,5 kg seit Programmstart. Noch 2 Übungen.<span class="ok">✓ Satz 3 im Workout gespeichert</span></div>
+            <div class="m o" data-a=".75">Läuft heute</div>
+          </div>
+          <div class="chap" data-c="3">
+            <span class="st">Heute · 21:30</span>
+            <div class="m i" data-a="0">Starker Tag: <b>Training ✓ Eiweiss 94 %</b>. Damit du morgen gut erholt bist: Licht aus um 23 Uhr, dann schaffst du deine 7,5 h.</div>
+            <div class="m o" data-a=".4">Mach ich. Gute Nacht</div>
+            <div class="m i" data-a=".7">Gute Nacht Marco. Ich melde mich morgen früh.</div>
+          </div>
+          <div class="chap" data-c="4">
+            <span class="st">Samstag · 10:15</span>
+            <div class="m o" data-a="0">Beim Laufen tut mir seit gestern das Knie weh. Kannst du mich kurz anrufen?</div>
+            <div class="st" data-a=".4">An deinen Coach weitergeleitet</div>
+          </div>
+          <div class="chap" data-c="5">
+            <span class="st">Sonntag · 18:00</span>
+            <div class="m i" data-a="0">Deine Woche: <b>4 von 4 Trainings, 6 von 7 Check-ins</b>, Eiweiss im Schnitt 92 %. Nächste Woche steigern wir leicht.<span class="ok">✓ Wochenreport in der App</span></div>
+            <div class="m o" data-a=".3">Weiter so</div>
+          </div>
         </div>
-      </div>
-      <div class="hsync" aria-hidden="true"><svg viewBox="0 0 200 60" preserveAspectRatio="none"><path id="hsP" d="M2 52 C 70 52, 110 8, 198 8"/></svg><i class="hsync__dot"></i></div>
-      <div class="chipf c1 flt hs-chip" aria-live="polite"><span class="ic">↗</span><div><b id="hsA">Morgen-Check-in erledigt</b><span id="hsAs">Kunden-App · Marco · 07:12</span></div></div>
-      <div class="chipf c2 flt flt--b hs-chip"><span class="ic ic--g">✓</span><div><b id="hsB">Briefing aktualisiert</b><span id="hsBs">Dashboard · 4 von 6 Kunden auf Kurs</span></div></div>
+        <div class="inp"><span>Nachricht an PULSE …</span><i></i></div>
+      </div></div>
     </div>
+    <div class="bigbadge" id="badge" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></div>
+    <div class="whiteout" id="white"></div>
   </div>
 </section>
 
-<!-- WIRKUNG -->
-<section class="sec" id="wirkung">
-  <div class="wrap">
-    <div class="reveal">
-      <p class="eyebrow">Was PULSE für dein Business bewegt</p>
-      <h2 class="h2">Kundenerfolg ist<br><span>dein stärkstes Geschäftsmodell.</span></h2>
-      <p class="sub">Wer Ergebnisse sieht, bleibt. Wer bleibt, empfiehlt dich weiter und bucht mehr. PULSE hält diesen Kreislauf jeden Tag in Gang, bei jedem einzelnen Kunden.</p>
-    </div>
-    <div class="loop reveal" id="loop">
-      <div class="loop__vis" aria-hidden="true">
-        <svg viewBox="0 0 400 400">
-          <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a54ff"/><stop offset=".55" stop-color="#79A9DB"/><stop offset="1" stop-color="#5bb08a"/></linearGradient></defs>
-          <circle class="loop__track" cx="200" cy="200" r="150"/>
-          <circle class="loop__arc" cx="200" cy="200" r="150"/>
-        </svg>
-        <div class="loop__spin"><i></i></div>
-        <div class="loop__core"><img src="assets/app/orb.webp" alt=""><b>PULSE</b><small>24/7 bei jedem Kunden</small></div>
-        <div class="loop__fly"></div><span class="loop__n n0">Ergebnisse</span><span class="loop__n n1">Bindung</span><span class="loop__n n2">Empfehlungen</span><span class="loop__n n3">Umsatz</span>
-      </div>
-      <ol class="loop__list">
-        <li><button type="button"><span>01</span><b>Bessere Ergebnisse</b><p>PULSE begleitet jeden Tag mit Plan, Erinnerung, Rückfrage und Anpassung. Deine Kunden setzen um, was du planst, auch zwischen den Terminen.</p><span class="loop__tags"><small>Aus der App</small><em>Trainingsplan</em><em>Ernährung per Foto</em><em>Tagesführung</em><em>Recovery</em></span><i class="loop__bar"></i></button></li>
-        <li><button type="button"><span>02</span><b>Weniger Kündigungen</b><p>Persönliche Betreuung rund um die Uhr, auf WhatsApp, Telegram oder in der App. Wird ein Kunde still, merkt PULSE es früh und holt ihn zurück, bevor er kündigt.</p><span class="loop__tags"><small>Aus der App</small><em>Chat rund um die Uhr</em><em>Abend-Check-in</em><em>Frühwarnung</em><em>Coach-Eskalation</em></span><i class="loop__bar"></i></button></li>
-        <li><button type="button"><span>03</span><b>Mehr Empfehlungen</b><p>Fortschritte bei Gewicht, Kraft, Schlaf und Erholung werden messbar. Zufriedene Kunden erzählen davon und bringen neue mit.</p><span class="loop__tags"><small>Aus der App</small><em>Wochenreport</em><em>Fortschrittsfotos</em><em>Körperwerte</em><em>Laborwerte</em></span><i class="loop__bar"></i></button></li>
-        <li><button type="button"><span>04</span><b>Mehr Umsatz</b><p>Längere Mitgliedschaften, Premium-Betreuung als Zusatzpaket und künftig Produktverkäufe über den PULSE Marketplace.</p><span class="loop__tags"><small>Aus der App</small><em>Premium-Betreuung</em><em>Shop im Chat (bald)</em><em>Partner-Check-ups</em><em>Mehr Kunden pro Coach</em></span><i class="loop__bar"></i></button></li>
-      </ol>
-    </div>
-    <div class="v6">
-      <article class="v6c reveal"><p class="eyebrow">Skalierbar</p><h3>Mehr Kunden pro Coach.</h3><p>Das Tagesbriefing zeigt dir, wer dich heute braucht. Alle anderen begleitet PULSE. Dein Wachstum hängt nicht mehr an deinen Stunden.</p></article>
-      <article class="v6c reveal"><p class="eyebrow">Neue Einnahmequelle</p><h3>Betreuung zwischen den Terminen verkaufen.</h3><p>Biete digitale Begleitung als Premium-, Online- oder Hybrid-Mitgliedschaft an. Ohne zusätzliches Personal.</p></article>
-      <article class="v6c reveal"><p class="eyebrow">Positionierung</p><h3>Vom Studio zum Gesundheitsanbieter.</h3><p>Schlaf, HRV, Recovery und Laborwerte in einer App. Das hebt dich vom Wettbewerb ab und rechtfertigt höhere Preise.</p></article>
-      <article class="v6c reveal"><p class="eyebrow">Qualität</p><h3>Jeder Kunde bekommt dein Bestes.</h3><p>PULSE betreut nach deiner Methodik. Am Montagmorgen genauso wie am Sonntagabend, egal welcher Trainer Dienst hat.</p></article>
-      <article class="v6c reveal"><p class="eyebrow">Unabhängigkeit</p><h3>Die Kundenbeziehung bleibt im Studio.</h3><p>Pläne, Verlauf und Gespräche liegen in PULSE statt auf dem Handy einzelner Trainer. Wechselt jemand im Team, bleibt die Betreuung.</p></article>
-      <article class="v6c reveal"><p class="eyebrow">Überblick</p><h3>Entscheiden mit Daten.</h3><p>Wer macht Fortschritte, wer wird still, wer braucht deinen Anruf: Das Dashboard zeigt es dir jeden Morgen.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- APP -->
 <section class="sec b-dark" id="app" data-dark>
   <div class="wrap">
     <div class="reveal">
@@ -115,9 +194,9 @@
         <li><button type="button"><b>Recovery</b><p>Bereitschaft in Prozent. PULSE stimmt das Training auf die Erholung ab.</p><i></i></button></li>
         <li><button type="button"><b>Mahlzeit erfassen</b><p>Per Foto, Sprache, Suche oder Strichcode. Kalorien und Makros, ohne Tabellen zu pflegen.</p><i></i></button></li>
         <li><button type="button"><b>Training</b><p>Dein Plan, Satz für Satz, mit Gewichten, Wiederholungen und Pausen-Timer.</p><i></i></button></li>
-        <li><button type="button"><b>Laborwerte</b><p>Befund hochladen, PULSE ordnet die Werte verständlich ein. Ohne Diagnose.</p><i></i></button></li>
+        <li><button type="button"><b>Laborwerte</b><p>Befunde gehören in den persönlichen Austausch. Medizinische Fragen leitet PULSE an dich weiter.</p><i></i></button></li>
         <li><button type="button"><b>Digitaler Zwilling</b><p>Messungen, Plan und Labor in einem Körpermodell: heute, in zwölf Wochen und am Ziel.</p><i></i></button></li>
-        <li><button type="button"><b>Chat rund um die Uhr</b><p>Persönliche Antworten zu jeder Tageszeit, auf Basis der echten Daten deines Kunden.</p><i></i></button></li>
+        <li><button type="button"><b>Chat rund um die Uhr</b><p>Persönliche Antworten zu jeder Tageszeit, nach deinen Vorgaben. Heikle Themen gehen direkt an dich.</p><i></i></button></li>
       </ol>
       <div class="ashow__stage">
         <div class="ashow__glow"></div>
@@ -142,7 +221,87 @@
     <p class="dnote">Originalansichten aus PULSE 3.0 mit fiktiven Beispieldaten. Welche Werte verfügbar sind, hängt vom genutzten Wearable ab.</p>
   </div>
 </section>
+<section id="wirkung" class="scope-stage">
+  <div class="scope-pin">
+    <div class="wrap">
+      <p class="eyebrow">Vom Einzelcoaching zum ganzen Studio</p>
+      <h2 class="h2">Das war ein Kunde.<br><span>Jetzt denk an dein ganzes Studio.</span></h2>
+      <div class="scope-visual" aria-hidden="true"><canvas id="members"></canvas><img src="assets/biz/dashboard-heute.webp" alt=""></div>
+    </div>
+  </div>
+</section>
+<!-- WIRKUNG -->
+<section class="sec" id="vorteile">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Was PULSE für dein Business bewegt</p>
+      <h2 class="h2">Kundenerfolg ist<br><span>dein stärkstes Geschäftsmodell.</span></h2>
+      <p class="sub">Wer Ergebnisse sieht, bleibt. Wer bleibt, empfiehlt dich weiter und bucht mehr. PULSE hält diesen Kreislauf jeden Tag in Gang, bei jedem einzelnen Kunden.</p>
+    </div>
+    <div class="business-paths">
+      <article><h3>Bestehende Mitglieder</h3><p>Wenn ein Mitglied seltener trainiert, siehst du es im Briefing und kannst persönlich nachfragen.</p></article>
+      <article><h3>Premium-Mitgliedschaft</h3><p>Biete Wochenberichte, Plananpassungen und Betreuung zwischen den Terminen als Zusatzpaket an.</p></article>
+      <article><h3>Online-Coaching</h3><p>Als Personal Trainer kannst du auch Kunden begleiten, die nicht vor Ort trainieren. Du verkaufst Betreuung, nicht nur einzelne Stunden.</p></article>
+    </div>
+    <div class="loop reveal" id="loop">
+      <div class="loop__vis" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a54ff"/><stop offset=".55" stop-color="#79A9DB"/><stop offset="1" stop-color="#5bb08a"/></linearGradient></defs>
+          <circle class="loop__track" cx="200" cy="200" r="150"/>
+          <circle class="loop__arc" cx="200" cy="200" r="150"/>
+        </svg>
+        <div class="loop__spin"><i></i></div>
+        <div class="loop__core"><img src="assets/app/orb.webp" alt=""><b>PULSE</b><small>24/7 bei jedem Kunden</small></div>
+        <div class="loop__fly"></div><span class="loop__n n0">Ergebnisse</span><span class="loop__n n1">Bindung</span><span class="loop__n n2">Empfehlungen</span><span class="loop__n n3">Umsatz</span>
+      </div>
+      <ol class="loop__list">
+        <li><button type="button"><span>01</span><b>Bessere Ergebnisse</b><p>PULSE begleitet jeden Tag mit Plan, Erinnerung, Rückfrage und Anpassung. Deine Kunden setzen um, was du planst, auch zwischen den Terminen.</p><span class="loop__tags"><small>Aus der App</small><em>Trainingsplan</em><em>Ernährung per Foto</em><em>Tagesführung</em><em>Recovery</em></span><i class="loop__bar"></i></button></li>
+        <li><button type="button"><span>02</span><b>Weniger Kündigungen</b><p>Persönliche Betreuung rund um die Uhr, per Telegram und in der PULSE-App. Wird ein Kunde still, merkt PULSE es früh und holt ihn zurück, bevor er kündigt.</p><span class="loop__tags"><small>Aus der App</small><em>Chat rund um die Uhr</em><em>Abend-Check-in</em><em>Frühwarnung</em><em>Coach-Eskalation</em></span><i class="loop__bar"></i></button></li>
+        <li><button type="button"><span>03</span><b>Mehr Empfehlungen</b><p>Fortschritte bei Gewicht, Kraft, Schlaf und Erholung werden messbar. Zufriedene Kunden erzählen davon und bringen neue mit.</p><span class="loop__tags"><small>Aus der App</small><em>Wochenreport</em><em>Fortschrittsfotos</em><em>Körperwerte</em><em>Laborwerte</em></span><i class="loop__bar"></i></button></li>
+        <li><button type="button"><span>04</span><b>Mehr Umsatz</b><p>Längere Mitgliedschaften, Premium-Betreuung als Zusatzpaket und künftig Produktverkäufe über den PULSE Marketplace.</p><span class="loop__tags"><small>Aus der App</small><em>Premium-Betreuung</em><em>Shop im Chat (bald)</em><em>Partner-Check-ups</em><em>Mehr Kunden pro Coach</em></span><i class="loop__bar"></i></button></li>
+      </ol>
+    </div>
+    <details class="more"><summary>Alle Vorteile für dein Studio</summary><div class="v6">
+      <article class="v6c reveal"><p class="eyebrow">Skalierbar</p><h3>Mehr Kunden pro Coach.</h3><p>Das Tagesbriefing zeigt dir, wer dich heute braucht. Alle anderen begleitet PULSE. Dein Wachstum hängt nicht mehr an deinen Stunden.</p></article>
+      <article class="v6c reveal"><p class="eyebrow">Neue Einnahmequelle</p><h3>Betreuung zwischen den Terminen verkaufen.</h3><p>Biete digitale Begleitung als Premium-, Online- oder Hybrid-Mitgliedschaft an. Ohne zusätzliches Personal.</p></article>
+      <article class="v6c reveal"><p class="eyebrow">Positionierung</p><h3>Vom Studio zum Gesundheitsanbieter.</h3><p>Schlaf, HRV, Recovery und Laborwerte in einer App. Das hebt dich vom Wettbewerb ab und rechtfertigt höhere Preise.</p></article>
+      <article class="v6c reveal"><p class="eyebrow">Qualität</p><h3>Jeder Kunde bekommt dein Bestes.</h3><p>PULSE betreut nach deiner Methodik. Am Montagmorgen genauso wie am Sonntagabend, egal welcher Trainer Dienst hat.</p></article>
+      <article class="v6c reveal"><p class="eyebrow">Unabhängigkeit</p><h3>Die Kundenbeziehung bleibt im Studio.</h3><p>Pläne, Verlauf und Gespräche liegen in PULSE statt auf dem Handy einzelner Trainer. Wechselt jemand im Team, bleibt die Betreuung.</p></article>
+      <article class="v6c reveal"><p class="eyebrow">Überblick</p><h3>Entscheiden mit Daten.</h3><p>Wer macht Fortschritte, wer wird still, wer braucht deinen Anruf: Das Dashboard zeigt es dir jeden Morgen.</p></article>
+    </div></details>
+  </div>
+</section>
+<section id="dashboard" class="sec">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Autonome Kundenbetreuung. Deine Kontrolle.</p>
+      <h2 class="h2">PULSE betreut.<br><span>Du greifst ein, wenn es zählt.</span></h2>
+      <p class="sub">PULSE übernimmt die tägliche Kundenbegleitung nach deinen Betreuungsvorgaben. Dein tägliches Briefing zeigt dir, was läuft und wo deine persönliche Unterstützung oder Freigabe gefragt ist.</p>
+    </div>
+    <div class="dash">
+      <div class="bframe reveal">
+        <div class="bframe__bar"><i></i><i></i><i></i><span>PULSE · Heute</span></div>
+        <div class="bframe__img" id="dashHs">
+          <img class="on" src="assets/biz/dashboard-heute.webp" alt="PULSE-Dashboard „Heute“ mit Eskalationsleiste, Briefing, Kennzahlen, Entscheidungen, Puls von heute und Kundenmatrix. Fiktive Demodaten." loading="lazy">
+          <button type="button" class="hs" style="left:66%;top:30.5%" aria-label="Markierung 1: Briefing">1</button>
+          <button type="button" class="hs" style="left:94%;top:9.8%" aria-label="Markierung 2: Eskalationen">2</button>
+          <button type="button" class="hs" style="left:35.5%;top:51%" aria-label="Markierung 3: Kennzahlen">3</button>
+          <button type="button" class="hs" style="left:31%;top:70.6%" aria-label="Markierung 4: Entscheidungen">4</button>
+          <button type="button" class="hs" style="left:89%;top:70.6%" aria-label="Markierung 5: Kundenentwicklung">5</button>
+        </div>
+      </div>
+      <div class="dexp fade-sw" id="dexp" aria-live="polite">
+        <p class="dexp__n"><span id="erNr">1</span><small>/ 5</small></p>
+        <h3 id="erTitel">Dein tägliches Briefing</h3>
+        <p id="erText"></p>
+        <div class="flow"><b>So läuft es ab</b><span id="erAblauf"></span></div>
+        <div class="dexp__nav"><button type="button" id="erZurueck" aria-label="Vorherige Markierung">←</button><button type="button" id="erVor" aria-label="Nächste Markierung">→</button></div>
+      </div>
+    </div>
 
+    <p class="terms">Beispieldaten. Wähle eine Markierung für die passende Dashboard-Funktion.</p>
+  </div>
+</section>
 <!-- BINDUNG -->
 <section class="sec sec--card" id="bindung">
   <div class="wrap">
@@ -175,14 +334,126 @@
     <p class="dnote dnote--l">Schematische Darstellung des Ablaufs, keine Messwerte.</p>
   </div>
 </section>
-
-<!-- MARKETPLACE -->
+<section class="sec" id="branding">
+ <div class="wrap duo">
+   <div><p class="eyebrow">Deine Marke in PULSE</p><h2 class="h2">Dein Name.<br><span>Dein Coaching.</span></h2>
+    <p class="sub">Dein Studiologo und dein Name erscheinen im Dashboard und in der PULSE-App deiner Kunden. Du passt Trainings- und Ernährungspläne an deine Methodik an.</p>
+    <p class="sub">Deine Kunden erfassen Mahlzeiten per Foto, Sprachnachricht oder Strichcode. Training, Fortschritt und Wochenreport sehen sie in der App. Apple Health, WHOOP und Oura lassen sich verbinden.</p>
+    <div class="brandform"><label for="studioName">Dein Studio in der Vorschau</label><input id="studioName" placeholder="Dein Studio" maxlength="32" autocomplete="off">
+    <div class="swatches" aria-label="Vorschaufarbe"><button type="button" aria-label="Violett" aria-pressed="true" style="--paint:#6038ef"></button><button type="button" aria-label="Blau" aria-pressed="false" style="--paint:#2268be"></button><button type="button" aria-label="Grün" aria-pressed="false" style="--paint:#127763"></button><button type="button" aria-label="Graphit" aria-pressed="false" style="--paint:#252634"></button></div>
+    <label class="logo-file">Logo auswählen<input type="file" id="logoFile" accept="image/jpeg,image/webp,image/png"></label><button type="button" id="resetLogo" hidden>Logo entfernen</button></div>
+    <p class="terms" id="logoHint">Lokale Vorschau. Name und Logo werden nicht hochgeladen.</p>
+   </div>
+   <div class="brandpreview">
+    <div class="branded desktop-demo"><div class="mark"><i>DS</i><b>Dein Studio</b></div><img src="assets/biz/dashboard-heute.webp" loading="lazy" alt="Studio-Dashboard mit Beispielkunden"></div>
+    <div class="branded phone-demo"><div class="mark"><i>DS</i><b>Dein Studio</b></div><img src="assets/app/heute.webp" loading="lazy" alt="Tagesübersicht in der PULSE-App"></div>
+   </div>
+ </div>
+</section>
+<section class="sec sec--card" id="betreuungsaufwand">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Mehr Kapazität für dein Business</p>
+      <h2 class="h2">Weniger Routine.<br><span>Mehr Raum für Kunden.</span></h2>
+      <p class="sub">Wo bindet die tägliche Betreuung heute deine Zeit? Sieh dir den Ablauf mit PULSE an und rechne mit deinen eigenen Angaben.</p>
+    </div>
+    <details class="more"><summary>Deinen heutigen Zeitaufwand berechnen</summary><div class="rgrid">
+      <div class="cmp reveal">
+        <h3>So verändert sich dein Betreuungsalltag.</h3>
+        <table>
+          <thead><tr><th>Deine Aufgabe</th><th>Heute manuell</th><th>Mit PULSE</th></tr></thead>
+          <tbody>
+            <tr><th>Dranbleiben</th><td>Check-ins und Erinnerungen einzeln schreiben.</td><td>PULSE begleitet die Umsetzung und fragt proaktiv nach.</td></tr>
+            <tr><th>Überblick</th><td>Chats und Einträge einzeln durchgehen.</td><td>Das tägliche Briefing bündelt, was läuft und Aufmerksamkeit braucht.</td></tr>
+            <tr><th>Entscheiden</th><td>Antworten und Plananpassungen selbst vorbereiten.</td><td>Vorbereitete Vorschläge prüfen und dort eingreifen, wo du gefragt bist.</td></tr>
+          </tbody>
+        </table>
+        <a class="lnk" href="#tour">Den Ablauf in PULSE ansehen</a>
+      </div>
+      <div class="calc reveal">
+        <p class="eyebrow">Deine Ausgangslage</p>
+        <h3 style="margin-top:12px">Wie viel Zeit steckt heute in deiner Routine?</h3>
+        <p>Für Check-ins, Erinnerungen, Rückfragen und das Zusammenführen von Informationen.</p>
+        <div class="calc__in">
+          <label>Betreute Kunden<input id="calcK" type="number" inputmode="numeric" min="0" max="10000" value="30"></label>
+          <label>Minuten pro Kunde / Woche<input id="calcM" type="number" inputmode="numeric" min="0" max="10080" value="30"></label>
+        </div>
+        <p class="err" id="calcErr" hidden>Bitte gib eine gültige Kundenanzahl (0–10’000) und Minuten pro Woche (0–10’080) ein.</p>
+        <div class="calc__out" aria-live="polite">
+          <div><b id="calcW">15</b><span>Stunden pro Woche</span></div>
+          <div><b id="calcMo">65</b><span>Stunden pro Monat</span></div>
+        </div>
+        <p class="fine">Dein heutiger Aufwand, keine zugesagte Zeitersparnis. Beispielwerte sind frei änderbar. Rechnung: Kunden × Minuten ÷ 60; Monat = 52 ÷ 12 Wochen. Deine Angaben bleiben im Browser.</p>
+      </div>
+    </div></details>
+  </div>
+</section>
+<section class="sec" id="rechner"><div class="wrap">
+ <p class="eyebrow">Beispielrechnung</p><h2 class="h2">Was bleibt dir<br><span>von der Online-Betreuung?</span></h2>
+ <div class="numbers duo">
+ <div><p class="sub">Für die Rechnung zählen nur Kunden, die du in diesem Monat mit PULSE betreust.</p>
+ <div class="scenarios" aria-label="Beispiel auswählen"><button type="button" aria-pressed="true">Personal Training</button><button type="button" aria-pressed="false">Fitnessstudio</button></div>
+ <div class="sliders">
+ <div id="membership" hidden>
+ <label for="memberCount">Mitglieder im Studio<input type="number" id="memberCount" min="0" max="100000" value="1500"></label>
+ <input type="range" aria-label="Mitglieder im Studio einstellen" id="memberSlide" min="0" max="5000" value="1500" step="1">
+ <label for="shareCount">Anteil mit Betreuung (%)<input type="number" id="shareCount" min="0" max="100" value="10"></label>
+ <input type="range" aria-label="Anteil mit Betreuung einstellen" id="shareSlide" min="0" max="100" value="10">
+ <p id="shareHint" class="terms"></p></div>
+ <div id="individual"><label for="activeCount">Aktive Kunden<input type="number" id="activeCount" min="0" max="100000" value="20"></label>
+ <input type="range" aria-label="Aktive Kunden einstellen" id="activeSlide" min="0" max="5000" value="20"></div>
+ <label for="customerRate">Dein Monatspreis (CHF)<input type="number" id="customerRate" min="0" max="10000" value="99"></label>
+ <input type="range" aria-label="Betreuungspreis einstellen" id="rateSlide" min="0" max="500" value="99">
+ </div>
+ <p class="terms">Alle Werte sind frei änderbare Beispiele. CHF 99 ist ein Beispielpreis für deine Online-Betreuung.</p></div>
+ <div class="results"><div class="ratepick"><button type="button" aria-pressed="true">Standard</button><button type="button" aria-pressed="false">Gründerpreis</button></div>
+ <dl><div><dt>Monatsumsatz</dt><dd id="gross"></dd></div><div><dt id="feeTitle">PULSE-Kosten</dt><dd id="fees"></dd></div></dl>
+ <div aria-live="polite"><p>Nach PULSE-Kosten pro Monat</p><strong id="net"></strong><p id="year"></p></div>
+ <small>Vor weiteren Betriebskosten, Steuern und eigenem Arbeitsaufwand. Hochrechnung bei gleichbleibenden Werten nach dem Test.</small></div>
+ </div></div></section>
+<section class="sec" id="preise">
+  <div class="wrap">
+    <p class="eyebrow">Preise nach dem Test</p>
+    <h2 class="h2">PULSE selbst kostet nichts.<br><span>Keine Grundgebühr, keine Einrichtungsgebühr.</span></h2>
+    <p class="sub">„Aktiv“ heisst: Der Kunde wurde in diesem Monat betreut. Pausierte Kunden kosten nichts.</p>
+    <div class="rates">
+      <article><h3>Standard</h3><p><strong>CHF 29</strong> pro aktivem Kunden und Monat, KI-Kosten inklusive.</p></article>
+      <article><h3>Gründerpreis:</h3> <p>Die ersten 10 Studios zahlen <strong>CHF 19</strong> pro Kunde, fest für 12 Monate.</p></article>
+    </div>
+    <div class="studio-trial">
+     <h3>Teste PULSE mit deinen eigenen Kunden.</h3>
+     <p>Wie oft melden sich deine Kunden zurück? Wie viel Zeit brauchst du für Freigaben? Vergleiche deinen Aufwand mit heute und rechne mit deinem eigenen Monatspreis nach, ob sich das Angebot für dich lohnt.</p>
+     <div class="trialstrip"><div><h3>30 Tage kostenlos testen, mit bis zu 25 Kunden.</h3> <p>Karte bei der Anmeldung hinterlegen, abgebucht wird erst nach dem Test. Danach läuft PULSE automatisch kostenpflichtig weiter.</p></div><a class="btn btn--v" href="https://app.pulsecoach.ch/registrieren">30 Tage kostenlos testen</a></div>
+    </div>
+  </div>
+</section>
+<section class="sec sec--card" id="tour"><div class="wrap">
+ <p class="eyebrow">Produkttour · In wenigen Klicks</p>
+      <h2 class="h2">Vom neuen Kunden zur<br><span>eingerichteten Betreuung.</span></h2>
+      <p class="sub">Starte mit einem Kunden, den du schon betreust. Du arbeitest im Browser und kannst weitere Mitglieder einzeln einladen, sobald der Ablauf für dich passt.</p>
+ <div class="duo steps">
+ <ol>
+   <li><button type="button" aria-pressed="true"><span>01</span>Kunden anlegen</button><p>Du erfasst Stammdaten, Einwilligung und Ziele.</p></li>
+   <li><button type="button" aria-pressed="false"><span>02</span>Einladungslink senden</button><p>Dein Kunde verbindet Telegram und die PULSE-App über deinen Link.</p></li>
+   <li><button type="button" aria-pressed="false"><span>03</span>Betreuung aktivieren</button><p>Du prüfst die Pläne und gibst die ersten Antworten frei.</p></li>
+ </ol>
+ <figure class="step-preview">
+   <img id="stepImage" src="assets/biz/t2-aufnahme.webp" alt="Profil eines Beispielkunden" loading="lazy">
+   <div id="invitePreview" hidden>
+     <div class="invite-chat"><small>Telegram · Einladung</small>
+     <p>Hallo Marco, hier ist dein persönlicher Zugang zur Betreuung. Über den Link verbindest du Telegram mit deiner PULSE-App.</p>
+     <b>Einladung für Marco</b></div>
+   </div>
+   <figcaption class="terms" aria-live="polite">Beispielansicht · Kundenprofil und Ziele</figcaption>
+ </figure>
+ </div>
+</div></section>
 <section class="sec" id="marketplace">
   <div class="wrap">
     <div class="reveal">
       <p class="eyebrow">PULSE Marketplace · In Vorbereitung</p>
       <h2 class="h2">Empfehlen, was wirklich fehlt.<br><span>Verkaufen, ohne zu verkaufen.</span></h2>
-      <p class="sub">PULSE kennt Ziele, Training, Ernährung und Gesundheitsdaten deiner Kunden. Daraus entsteht dein persönlicher Shop: Der Agent empfiehlt im richtigen Moment das passende Produkt, direkt im Chat. Du verdienst an jedem Verkauf mit, ohne selbst etwas zu tun.</p>
+      <p class="sub">Geplant ist ein persönlicher Shop in der PULSE-App. Deine Kunden erhalten passende Produktempfehlungen direkt im Chat. Du bestimmst das Sortiment und kannst an Verkäufen mitverdienen.</p>
     </div>
 
     <div class="mk2">
@@ -196,8 +467,8 @@
       <div class="mk2__txt">
         <p class="mk2__kick reveal">In der App deiner Kunden</p>
         <ol class="mkt__steps reveal">
-          <li><span>1</span><div><b>Erkennen</b><p>Die Daten zeigen den Bedarf: zu wenig Eiweiss, ein neuer Laufplan oder ein Laborwert ausserhalb des Bereichs.</p></div></li>
-          <li><span>2</span><div><b>Im Chat empfehlen</b><p>Der Agent zeigt das passende Produkt mit Bild, Preis und Grund. Klar als Empfehlung gekennzeichnet, ohne Druck.</p></div></li>
+          <li><span>1</span><div><b>Erkennen</b><p>Ein neuer Laufplan oder ein Eintrag im Ernährungstagebuch gibt den Anlass für eine Empfehlung.</p></div></li>
+          <li><span>2</span><div><b>Im Chat empfehlen</b><p>PULSE zeigt das passende Produkt mit Bild, Preis und Grund. Klar als Empfehlung gekennzeichnet, ohne Druck.</p></div></li>
           <li><span>3</span><div><b>Mit einem Tipp kaufen</b><p>Der Kunde entscheidet selbst und bestellt direkt im Gespräch. Im Shop findet er alles, was PULSE für ihn ausgewählt hat.</p></div></li>
         </ol>
         <div class="mkt__cats reveal"><span>Supplements</span><span>Studio-Merchandise</span><span>Gesundheits-Check-ups</span><span>Blut- und Laboranalysen</span><span>Laufschuhe</span><span>Sportbekleidung</span><span>Fitness-Equipment</span><span>Trinkflaschen</span></div>
@@ -262,7 +533,7 @@
               <div class="dsh__card dsh__feed">
                 <small class="dsh__lbl">Zuletzt empfohlen</small>
                 <div><img src="assets/biz/shop-whey.webp" alt="" loading="lazy"><span><b>Marco K.</b> · Whey Protein Vanille</span><em>Eiweiss-Lücke seit 14 Tagen</em><i class="pl pl--g">Gekauft</i></div>
-                <div><img src="assets/biz/shop-labor.webp" alt="" loading="lazy"><span><b>Lena F.</b> · Blutanalyse Basis-Check</span><em>Vitamin D unter dem Bereich</em><i class="pl pl--v">Angesehen</i></div>
+                <div><img src="assets/biz/shop-flasche.webp" alt="" loading="lazy"><span><b>Lena F.</b> · Trinkflasche 750 ml</span><em>Start ins Ausdauertraining</em><i class="pl pl--v">Angesehen</i></div>
                 <div><img src="assets/biz/shop-schuh.webp" alt="" loading="lazy"><span><b>Jonas M.</b> · Laufschuh Daily Cushion</span><em>Laufplan startet nächste Woche</em><i class="pl">Später</i></div>
               </div>
             </div>
@@ -281,272 +552,58 @@
       </div>
       <p class="mkd__cap">Beispielansicht mit fiktiven Produkten und Werten.</p>
     </div>
-    <p class="mkt__note">Der PULSE Marketplace ist in Vorbereitung. Start, Sortiment, Konditionen und deine Umsatzbeteiligung besprechen wir in der Demo.</p>
+    <p class="mkt__note">Der PULSE Marketplace ist in Vorbereitung. Die Vorschau zeigt beispielhaft, wie Empfehlungen, Verkäufe und Umsatzbeteiligung funktionieren könnten.</p>
   </div>
 </section>
-
-<!-- PRODUKTTOUR -->
-<section class="sec sec--card" id="tour" style="padding-bottom:110px">
-  <div class="wrap">
-    <div class="reveal">
-      <p class="eyebrow">Produkttour</p>
-      <h2 class="h2">Vom neuen Kunden zur<br><span>eingerichteten Betreuung.</span></h2>
-      <p class="sub">Folge Marco, einem fiktiven Neukunden, durch vier Schritte. Jede Ansicht ist eine Originalaufnahme aus PULSE.</p>
-    </div>
-    <div class="tour">
-      <div class="tour__steps">
-        <article class="tstep">
-          <p class="tstep__n"><b>1</b>Kunde anlegen · Stammdaten und Ziele</p>
-          <h3>Marco wird Kunde.</h3>
-          <p>Du erfasst Stammdaten, Einwilligung und Ziele. Danach öffnet sich direkt das Kundensetup, das du später auch zum Anpassen nutzt.</p>
-          <div class="tblk">
-            <div><b>PULSE übernimmt</b><p>Legt das Kundenprofil an und rechnet aus Gewicht, Grösse und Körperfett die Zusammensetzung und den Grundumsatz. Mit der Betreuungsform weiss PULSE, welche Einheiten mit dir im Studio laufen.</p></div>
-            <div><b>Dein Kunde erlebt</b><p>Noch nichts. Die Begleitung startet erst, wenn du sie aktivierst.</p></div>
-            <div><b>Für dich</b><p>Alle Angaben an einem Ort statt in Notizen, Tabellen und Chatverläufen.</p></div>
-          </div>
-          <div class="tstep__img"><div class="bframe"><div class="bframe__bar"><i></i><i></i><i></i><span>Kunde anlegen</span></div><div class="bframe__img"><img src="assets/biz/t1-kunde-anlegen.webp" alt="Maske „Kunde anlegen“" loading="lazy"></div></div></div>
-        </article>
-        <article class="tstep">
-          <p class="tstep__n"><b>2</b>Plan erstellen &amp; prüfen · Training und Ernährung</p>
-          <h3>Ziele erfassen. Pläne vorbereiten. Prüfen.</h3>
-          <p>Du wählst eine Vorlage oder sagst in einem Satz, was der Plan leisten soll. PULSE fragt nur nach, was fehlt.</p>
-          <div class="tblk">
-            <div><b>PULSE übernimmt</b><p>Holt Einheiten und Übungen aus erprobten Vorlagen, rechnet Kalorienziel und Makros aus dem Setup und erstellt den 7-Tage-Ernährungsplan. Du prüfst den Entwurf auf deine Vorgaben, bevor du ihn übernimmst.</p></div>
-            <div><b>Dein Kunde erlebt</b><p>Noch nichts. Erst was du übernimmst, kommt bei ihm an.</p></div>
-            <div><b>Für dich</b><p>Du startest bei einem prüfbaren Entwurf statt beim leeren Blatt.</p></div>
-          </div>
-          <div class="tstep__img"><div class="bframe"><div class="bframe__bar"><i></i><i></i><i></i><span>Planvorschau</span></div><div class="bframe__img"><img src="assets/biz/t4b-planvorschau.webp" alt="Trainingsplan-Vorschau" loading="lazy"></div></div></div>
-        </article>
-        <article class="tstep">
-          <p class="tstep__n"><b>3</b>Betreuung aktivieren · Plan in der Kunden-App</p>
-          <h3>Betreuung aktivieren.</h3>
-          <p>Plan und Begleitung stehen bereit. Chat und Kunden-App setzen deine Betreuung im Alltag fort.</p>
-          <div class="tblk">
-            <div><b>PULSE übernimmt</b><p>PULSE meldet sich zum richtigen Zeitpunkt, z. B. für Schlaf, Energie oder Fortschritte.</p></div>
-            <div><b>Dein Kunde erlebt</b><p>Der Trainingsplan ist jederzeit in der Kunden-App verfügbar.</p></div>
-            <div><b>Für dich</b><p>Kontinuierliche digitale Begleitung anbieten, ohne jede Routineinteraktion selbst zu übernehmen.</p></div>
-          </div>
-          <div class="tstep__img"><div class="phs">
-            <div class="ph"><div class="ph__scr"><img src="assets/app/heute.webp" alt="Kunden-App: Heute" loading="lazy"></div></div>
-            <div class="ph"><div class="ph__scr"><img src="assets/app/chat.webp" alt="Kunden-App: Chat mit PULSE" loading="lazy"></div></div>
-          </div></div>
-        </article>
-        <article class="tstep">
-          <p class="tstep__n"><b>4</b>Fortschritte steuern · Rückmeldungen und Nachsteuern</p>
-          <h3>Du entscheidest. PULSE bereitet vor.</h3>
-          <p>PULSE führt Training, Ernährung, Check-ins und Gewicht zusammen und legt dir hin, was eine Entscheidung braucht.</p>
-          <div class="tblk">
-            <div><b>PULSE übernimmt</b><p>Bewertet, wer auf Kurs ist, schreibt bei Planwünschen einen fertigen Vorschlag und bei Fragen einen Antwortentwurf. Für Hinweise auf Schmerz, Medikamente oder psychische Belastung ist die Weitergabe an dich vorgesehen; sie gehören in die persönliche Betreuung.</p></div>
-            <div><b>Dein Kunde erlebt</b><p>Eine Rückmeldung, auch wenn du gerade im Training stehst. Planänderungen kommen von dir und erscheinen in seiner App.</p></div>
-            <div><b>Für dich</b><p>Du prüfst vorbereitete Vorschläge, statt jede Antwort neu zu formulieren.</p></div>
-          </div>
-          <div class="tstep__img"><div class="bframe"><div class="bframe__bar"><i></i><i></i><i></i><span>Planvorschlag</span></div><div class="bframe__img"><img src="assets/biz/d6-planvorschlag.webp" alt="Planvorschlag zur Freigabe" loading="lazy"></div></div></div>
-        </article>
-      </div>
-      <div class="tour__stage" aria-hidden="true">
-        <div class="ttabs" role="tablist">
-          <button type="button" role="tab">1 · Kunde anlegen</button>
-          <button type="button" role="tab">2 · Plan erstellen</button>
-          <button type="button" role="tab">3 · Aktivieren</button>
-          <button type="button" role="tab">4 · Steuern</button>
-        </div>
-        <div class="tvis">
-          <div class="tv">
-            <div class="bframe"><div class="bframe__bar"><i></i><i></i><i></i><span>Kunde anlegen</span></div>
-              <div class="bframe__img" data-cycle="3400"><img class="on" src="assets/biz/t1-kunde-anlegen.webp" alt="" loading="lazy"><img src="assets/biz/t2-aufnahme.webp" alt="" loading="lazy"></div></div>
-            <div class="chipf cA"><span class="ic ic--g">✓</span><div><b>Grundumsatz berechnet</b>Aus Gewicht, Grösse, Körperfett</div></div>
-          </div>
-          <div class="tv">
-            <div class="bframe"><div class="bframe__bar"><i></i><i></i><i></i><span>Training &amp; Ernährung</span></div>
-              <div class="bframe__img" data-cycle="3400"><img class="on" src="assets/biz/t4b-planvorschau.webp" alt="" loading="lazy"><img src="assets/biz/t8-ernaehrungsplan.webp" alt="" loading="lazy"></div></div>
-            <div class="chipf cB"><span class="ic">1</span><div><b>Entwurf</b>Trainingsplan aus der Vorlage</div></div>
-            <div class="chipf cA" style="bottom:96px"><span class="ic">2</span><div><b>Berechnung</b>Ernährungsplan, meist 1–2 Minuten</div></div>
-            <div class="chipf cA"><span class="ic ic--g">3</span><div><b>Prüfung</b>Du passt an und übernimmst</div></div>
-          </div>
-          <div class="tv tv--ph">
-            <div class="ph"><div class="ph__scr"><div class="ph__isl"></div><img src="assets/app/heute.webp" alt="" loading="lazy"></div></div>
-            <div class="ph"><div class="ph__scr"><div class="ph__isl"></div><img src="assets/app/chat.webp" alt="" loading="lazy"></div></div>
-          </div>
-          <div class="tv">
-            <div class="bframe"><div class="bframe__bar"><i></i><i></i><i></i><span>Entscheidungen</span></div>
-              <div class="bframe__img" data-cycle="3400"><img class="on" src="assets/biz/d6-planvorschlag.webp" alt="" loading="lazy"><img src="assets/biz/d4-freigabe.webp" alt="" loading="lazy"><img src="assets/biz/d5-eskalation.webp" alt="" loading="lazy"></div></div>
-            <div class="chipf cA"><span class="ic ic--r">!</span><div><b>Eskalation an dich</b>Schmerz, Medikamente, Belastung</div></div>
-          </div>
-        </div>
-        <p class="tvcap"><i></i>Originalansichten aus PULSE · fiktive Beispieldaten</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- BETREUUNGSTAG -->
-<section class="sec b-dark" id="tag" data-dark>
-  <div class="wrap">
-    <div class="reveal">
-      <p class="eyebrow">Der Beispieltag deiner Kunden</p>
-      <h2 class="h2">Ein Tag mit PULSE.<br><span>Sechs Momente.<br>Ein Assistant, der mitdenkt.</span></h2>
-      <p class="sub">So begleitet PULSE deine Kunden zwischen deinen Terminen: mit Orientierung, Erinnerungen und Unterstützung bei Training und Ernährung.</p>
-    </div>
-    <div class="day" id="dayPlayer">
-      <div class="day__nav">
-        <ol class="day__list" id="dayList" aria-label="Momente des Tages"></ol>
-        <div class="day__ctl"><button type="button" id="dayPause" aria-pressed="false">Pause</button><button type="button" id="dayNext">Nächster Moment →</button></div>
-      </div>
-      <div class="ph ph--chat">
-        <div class="ph__scr">
-          <div class="ph__isl"></div>
-          <div class="chd"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span><div><b>PULSE Assistant</b><small>Dein Personal Assistant</small></div></div>
-          <div class="chat"><div class="chap on" id="dayChat" aria-live="polite"></div></div>
-          <div class="inp">Nachricht an PULSE …<i></i></div>
-        </div>
-      </div>
-      <div class="day__info fade-sw" id="dayInfo">
-        <h3 id="dayTitle">Dein Tag.
-Dein Fokus.</h3>
-        <p id="daySub">Dein Coach kennt heute deine Prioritäten.</p>
-        <div class="dcards">
-          <div class="dcard"><small><i></i>Was PULSE gerade tut</small><b id="dayWhy">Plant deinen Tag aus deinen Vorgaben.</b><p id="dayWhyD">Training, Ernährung und Erholung werden in konkrete Schritte übersetzt.</p></div>
-          <div class="dcard" id="cEv"><small><i></i>In deinem Dashboard</small><b id="dayEv">Tagesplan an Lisa gesendet</b><p id="dayEvD">PULSE hat die wichtigsten Aufgaben und den Morgen-Check-in vorbereitet.</p></div>
-          <div class="dcard dcard--app" id="cUp"><small><i></i>In der Kunden-App</small><b id="dayUp">Morgen-Check-in beantwortet · Fokus für heute gesetzt</b></div>
-        </div>
-      </div>
-    </div>
-    <p class="dnote">Interaktive Simulation mit Beispieldaten. Keine Live-Verarbeitung.</p>
-  </div>
-</section>
-
-<!-- DASHBOARD -->
-<section class="sec" id="dashboard">
-  <div class="wrap">
-    <div class="reveal">
-      <p class="eyebrow">Autonome Kundenbetreuung. Deine Kontrolle.</p>
-      <h2 class="h2">PULSE betreut.<br><span>Du greifst ein, wenn es zählt.</span></h2>
-      <p class="sub">PULSE übernimmt die tägliche Kundenbegleitung nach deinen Betreuungsvorgaben. Dein tägliches Briefing zeigt dir, was läuft und wo deine persönliche Unterstützung oder Freigabe gefragt ist.</p>
-    </div>
-    <div class="dash">
-      <div class="bframe reveal">
-        <div class="bframe__bar"><i></i><i></i><i></i><span>PULSE · Heute</span></div>
-        <div class="bframe__img" id="dashHs">
-          <img class="on" src="assets/biz/dashboard-heute.webp" alt="PULSE-Dashboard „Heute“ mit Eskalationsleiste, Briefing, Kennzahlen, Entscheidungen, Puls von heute und Kundenmatrix. Fiktive Demodaten." loading="lazy">
-          <button type="button" class="hs" style="left:66%;top:30.5%" aria-label="Markierung 1: Briefing">1</button>
-          <button type="button" class="hs" style="left:94%;top:9.8%" aria-label="Markierung 2: Eskalationen">2</button>
-          <button type="button" class="hs" style="left:35.5%;top:51%" aria-label="Markierung 3: Kennzahlen">3</button>
-          <button type="button" class="hs" style="left:31%;top:70.6%" aria-label="Markierung 4: Entscheidungen">4</button>
-          <button type="button" class="hs" style="left:89%;top:70.6%" aria-label="Markierung 5: Kundenentwicklung">5</button>
-        </div>
-      </div>
-      <div class="dexp fade-sw" id="dexp" aria-live="polite">
-        <p class="dexp__n"><span id="erNr">1</span><small>/ 5</small></p>
-        <h3 id="erTitel">Dein tägliches Briefing</h3>
-        <p id="erText"></p>
-        <div class="flow"><b>So läuft es ab</b><span id="erAblauf"></span></div>
-        <div class="dexp__nav"><button type="button" id="erZurueck" aria-label="Vorherige Markierung">←</button><button type="button" id="erVor" aria-label="Nächste Markierung">→</button></div>
-      </div>
-    </div>
-    <p class="dsum">Mehr Kunden betreuen, ohne jede Nachricht selbst zu beantworten oder jeden Fortschritt einzeln nachzuverfolgen. Originalansicht Dashboard „Heute“ im Demo-Studio mit sechs fiktiven Kunden.</p>
-  </div>
-</section>
-
-<!-- BETREUUNGSAUFWAND -->
-<section class="sec sec--card" id="betreuungsaufwand">
-  <div class="wrap">
-    <div class="reveal">
-      <p class="eyebrow">Mehr Kapazität für dein Business</p>
-      <h2 class="h2">Weniger Routine.<br><span>Mehr Raum für Kunden.</span></h2>
-      <p class="sub">Wo bindet die tägliche Betreuung heute deine Zeit? Sieh dir den Ablauf mit PULSE an und rechne mit deinen eigenen Angaben.</p>
-    </div>
-    <div class="rgrid">
-      <div class="cmp reveal">
-        <h3>So verändert sich dein Betreuungsalltag.</h3>
-        <table>
-          <thead><tr><th>Deine Aufgabe</th><th>Heute manuell</th><th>Mit PULSE</th></tr></thead>
-          <tbody>
-            <tr><th>Dranbleiben</th><td>Check-ins und Erinnerungen einzeln schreiben.</td><td>PULSE begleitet die Umsetzung und fragt proaktiv nach.</td></tr>
-            <tr><th>Überblick</th><td>Chats und Einträge einzeln durchgehen.</td><td>Das tägliche Briefing bündelt, was läuft und Aufmerksamkeit braucht.</td></tr>
-            <tr><th>Entscheiden</th><td>Antworten und Plananpassungen selbst vorbereiten.</td><td>Vorbereitete Vorschläge prüfen und dort eingreifen, wo du gefragt bist.</td></tr>
-          </tbody>
-        </table>
-        <a class="lnk" href="#tour">Den Ablauf in PULSE ansehen</a>
-      </div>
-      <div class="calc reveal">
-        <p class="eyebrow">Deine Ausgangslage</p>
-        <h3 style="margin-top:12px">Wie viel Zeit steckt heute in deiner Routine?</h3>
-        <p>Für Check-ins, Erinnerungen, Rückfragen und das Zusammenführen von Informationen.</p>
-        <div class="calc__in">
-          <label>Betreute Kunden<input id="calcK" type="number" inputmode="numeric" min="0" max="10000" value="30"></label>
-          <label>Minuten pro Kunde / Woche<input id="calcM" type="number" inputmode="numeric" min="0" max="10080" value="30"></label>
-        </div>
-        <p class="err" id="calcErr" hidden>Bitte gib eine gültige Kundenanzahl (0–10’000) und Minuten pro Woche (0–10’080) ein.</p>
-        <div class="calc__out" aria-live="polite">
-          <div><b id="calcW">15</b><span>Stunden pro Woche</span></div>
-          <div><b id="calcMo">65</b><span>Stunden pro Monat</span></div>
-        </div>
-        <p class="fine">Dein heutiger Aufwand, keine zugesagte Zeitersparnis. Beispielwerte sind frei änderbar. Rechnung: Kunden × Minuten ÷ 60; Monat = 52 ÷ 12 Wochen. Deine Angaben bleiben im Browser.</p>
-        <div class="calc__cta">Im Pilot prüfen wir gemeinsam, wie viel davon PULSE in deinem Ablauf übernehmen kann.<br><a class="btn btn--v btn--sm" href="https://cal.com/ken-buser-nyfsfe/pulse-demo" target="_blank" rel="noopener">Demo-Call buchen</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="sec" id="faq">
-  <div class="wrap faqgrid">
+<section class="sec" id="faq"><div class="wrap faqgrid">
     <div class="reveal">
       <p class="eyebrow">Fragen</p>
       <h2 class="h2">Was Anbieter<br><span>wissen möchten.</span></h2>
+      <ul class="studio-proof">
+       <li>Du gibst die ersten Antworten frei.</li>
+       <li>Sensible Fragen gehen an dich.</li>
+       <li>Datenbank in Zürich, Anwendung in Frankfurt.</li>
+      </ul>
     </div>
-    <div class="faq reveal">
+ <div class="faq">
       <details><summary>Für wen ist PULSE Business gedacht?</summary><p>Für Fitnessstudios, Personal Trainer, Coaching-Unternehmen und weitere Anbieter von Fitnessdienstleistungen, die ihre Kunden persönlich oder digital betreuen. PULSE verbindet Kundenverwaltung, Trainings- und Ernährungssteuerung und tägliche digitale Begleitung – für einzelne Anbieter und Teams.</p></details>
-      <details><summary>Wie schnell steht das Setup für einen neuen Kunden?</summary><p>Den Trainingsplan holst du im Dialog aus einer Vorlage, Kalorienziel und Makros rechnet PULSE beim Erfassen mit. Den 7-Tage-Ernährungsplan berechnet PULSE danach im Hintergrund, in unseren Messungen meist in ein bis zwei Minuten. Bevor dein Kunde etwas sieht, prüfst und übernimmst du.</p></details>
-      <details><summary>Schreibt PULSE meinen Kunden ohne mich?</summary><p>Am Anfang schlägt PULSE jede Antwort vor und du gibst sie frei. Wenn du PULSE vertraust, kannst du es selbst antworten lassen. Jede Nachricht siehst du im Dashboard.</p></details>
-      <details><summary>Was passiert bei Schmerzen, Medikamenten oder psychischer Belastung?</summary><p>Für solche Nachrichten sind Erkennung und Eskalation an dich vorgesehen. Dein Kunde bekommt einen festen Satz, dass du dich meldest, und du siehst den Fall sofort oben im Dashboard. PULSE gibt dazu keine Ratschläge.</p></details>
       <details><summary>Ersetzt PULSE die persönliche Betreuung durch mein Team?</summary><p>Du und dein Team legen Methodik, Pläne und Entscheidungen fest. PULSE übernimmt die tägliche digitale Begleitung und hebt hervor, wo persönliche Unterstützung gefragt ist.</p></details>
-      <details><summary>Was ist der PULSE Marketplace?</summary><p>Ein persönlicher Shop in der Betreuung. PULSE empfiehlt deinen Kunden passend zu ihren Daten Produkte und Leistungen, zum Beispiel Supplements, Studio-Merchandise, Equipment oder Laboranalysen, und du bist am Umsatz beteiligt. Der Marketplace ist in Vorbereitung; Start, Sortiment und Konditionen besprechen wir in der Demo.</p></details>
-      <details><summary>Wie erreichen meine Kunden PULSE?</summary><p>Über Telegram, WhatsApp oder den Chat in ihrer PULSE-App. Die App läuft als Web-App auf dem Handy, mit Plan, Übungsanleitungen, Ernährungstagebuch und Fortschritt.</p></details>
+<details><summary>Wie starte ich mit meiner bisherigen Studiosoftware?</summary><p>Für den Test legst du einzelne Kunden mit ihrer Einwilligung in PULSE an. Du arbeitest im Browser, ohne etwas zu installieren. Wenn du Daten automatisch aus deiner Studioverwaltung übernehmen möchtest, kläre die Anbindung für dein System vorab mit dem <a href="kontakt.html">Support</a>.</p></details>
+<details><summary>Wie teile ich die Betreuung im Team auf?</summary><p>Legt vor dem Start fest, wer das tägliche Briefing prüft, Antworten freigibt und persönliche Rückfragen übernimmt. Welche Zugänge und Rechte ihr dafür braucht, könnt ihr mit dem <a href="kontakt.html">Support</a> besprechen.</p></details>
+<details><summary>Brauche ich eine eigene Telefonnummer oder ein Telegram-Konto?</summary><p>Nein. Deine Kunden verbinden sich über deinen Einladungslink.</p></details>
+<details><summary>Was ist, wenn mein Kunde kein Telegram nutzen möchte?</summary><p>Für den Coaching-Chat braucht dein Kunde Telegram. In der PULSE-App sieht er seinen Plan, seine Einträge und seine Fortschritte. Kläre vor der Einladung, ob der Chat über Telegram für ihn passt.</p></details>
+<details><summary>Schreibt die KI ohne mein Wissen?</summary><p>Nein. Zu Beginn gibst du jede Antwort frei. Erst wenn du es aktivierst, antwortet PULSE bei Routinefragen selbst. Schmerzen, medizinische und psychische Themen gehen immer an dich.</p></details>
+<details><summary>Was passiert nach dem Test?</summary><p>PULSE läuft ohne Unterbruch weiter. Nach den 30 Tagen wird monatlich pro aktivem Kunden abgerechnet. Pausierte Kunden kosten nichts.</p></details>
+<details><summary>Was ist der Unterschied zwischen meinem Preis und den PULSE-Kosten?</summary><p>Dein Monatspreis ist der Betrag, den du in der Beispielrechnung für dein Angebot ansetzt. Davon zieht der Rechner die Kosten ab, die PULSE dir als Anbieter berechnet. Für ein Zusatzpaket gibst du nur den Aufpreis ein, nicht den gesamten Mitgliedsbeitrag.</p></details>
+<details><summary>Wo bekomme ich Hilfe beim Start oder bei Vertragsfragen?</summary><p>Über <a href="kontakt.html">Kontakt &amp; Support</a> erreichst du das PULSE-Team. Nenne dein Studio und deine Frage, etwa zur Einrichtung, zur Rechnungsstellung an deine Kunden oder zur Beendigung des Tests. Bitte sende keine Gesundheitsdaten mit.</p></details>
+<details><summary>Kostet ein Kunde mehr, wenn er viele Nachrichten schreibt?</summary><p>Nein. Im Standardtarif sind es immer CHF 29 pro aktivem Kunden und Monat, inklusive KI. Für die ersten 10 Studios gilt der Gründerpreis von CHF 19 für 12 Monate.</p></details>
+<details><summary>Wo liegen die Daten?</summary><p>Auf Servern in Europa. Die Datenbank befindet sich in Zürich, die Anwendung läuft in Frankfurt.</p></details>
+<details><summary>Wer ist für die Daten meiner Kunden verantwortlich?</summary><p>Wenn du die Betreuung bestimmst, bist du für die Datenbearbeitung verantwortlich. PULSE bearbeitet die Daten in deinem Auftrag im vereinbarten Umfang. Kläre vor dem Start, wie du beim Vertragsende Daten zurückerhältst oder löschen lässt. Mehr dazu im <a href="datenschutz.html#pulse-ueber-einen-coach-oder-ein-studio">Datenschutz für Studios und Coaches</a>.</p></details>
       <details><summary>Kann PULSE Ergebnisse garantieren?</summary><p>Nein. PULSE sorgt für einen klaren Plan und tägliche Unterstützung bei der Umsetzung. Was dein Kunde daraus macht, bleibt bei ihm.</p></details>
-      <details><summary>Wo werden die Daten verarbeitet?</summary><p>Für die Anwendung ist Frankfurt, für die Datenbank Zürich vorgesehen. Bei Messenger-, KI- und weiteren Diensten können andere Datenwege gelten. Vor der Einrichtung klären wir die beteiligten Anbieter und vereinbaren die erforderliche Auftragsbearbeitung. Details findest du in unseren <a href="datenschutz.html" style="color:var(--v);text-decoration:underline">Datenschutzhinweisen</a>.</p></details>
-      <details><summary>Wie aufwendig ist der Einstieg?</summary><p>Wir klären in der Demo, wie du heute arbeitest und welche Einrichtung nötig ist. Vorgaben, Kundengruppe, Freigabemodus und persönliche Übergaben legen wir für dein Pilotprojekt gemeinsam fest. Ein automatischer Datenumzug wird nicht vorausgesetzt.</p></details>
-      <details><summary>Wie starte ich mit PULSE?</summary><p>Mit einer persönlichen Einrichtung. Wir richten PULSE gemeinsam mit dir ein und starten mit einer ersten Kundengruppe als Pilot. Umfang und Preis klären wir vorher.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- PILOT / DEMO -->
-<section class="sec" id="pilot" style="padding-top:0">
-  <div class="wrap">
-    <div class="pilot reveal" data-dark>
-      <div>
-        <p class="eyebrow">45 Minuten · Persönliche Live-Demo</p>
-        <h2>Sieh, was PULSE<br><span>für dein Business bewegt.</span></h2>
-        <p>Buche deine 45-minütige Live-Demo. Wir zeigen dir PULSE anhand eines Beispielsetups, gehen auf deinen Fitnessbetrieb ein und klären Einrichtung, Betreuung und ein passendes Pilotprojekt.</p>
-        <div class="ctas"><a class="btn btn--white" href="https://cal.com/ken-buser-nyfsfe/pulse-demo" target="_blank" rel="noopener">Demo-Call buchen</a><a class="btn" style="color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)" href="business-demo.html">Ablauf der Demo</a></div>
-        <div class="mailrow"><span id="adresse">hello.pulse.coach@gmail.com</span><button type="button" data-copy="hello.pulse.coach@gmail.com" data-out="#kopiert" data-ok="Adresse kopiert. Betreff: „PULSE Business – persönliche Demo“.">Adresse kopieren</button><output id="kopiert"></output></div>
-        <p class="fine">Wähle deinen Termin direkt bei Cal.com. Die persönliche Softwarevorstellung dauert 45 Minuten und findet per Google Meet statt. Mit der Terminbuchung bestellst du kein kostenpflichtiges Pilotprojekt. Bitte verwende keine Kundendaten oder Gesundheitsangaben.</p>
-      </div>
-      <ol class="psteps">
-        <li><span>1</span><div><b>Deinen Ablauf gemeinsam durchspielen</b><p>Von der Kundenanlage über die Planung bis zur täglichen Begleitung und deinem Briefing.</p></div></li>
-        <li><span>2</span><div><b>Einrichtung und Kontrolle klären</b><p>Deine Vorgaben, Freigaben und persönliche Übergaben – dazu Leistungsumfang, Preis und Datenschutzunterlagen.</p></div></li>
-        <li><span>3</span><div><b>Überschaubar starten und prüfen</b><p>Nach Vereinbarung mit einer ersten Kundengruppe starten. Routineaufwand, nötige Eingriffe und Kundenaktivität auswerten, bevor du über den Ausbau entscheidest.</p></div></li>
-      </ol>
-      <div class="pnote"><b>Deine Vorgaben. Dein Freigabemodus. Dein Überblick.</b> Zu Beginn prüfst du vorgeschlagene Antworten. Den selbstständigen Betrieb aktivierst du, wenn Einrichtung und Ablauf für dich passen.</div>
-    </div>
-  </div>
-</section>
-
+</div>
+</div></section>
+<section id="start" class="sec b-dark" data-dark><div class="wrap">
+ <span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span>
+        <h2 class="h2">Sieh, was PULSE<br><span>für dein Business bewegt.</span></h2>
+ <p>30 Tage. Bis zu 25 Kunden. KI-Kosten inklusive.</p><a class="btn btn--white" href="https://app.pulsecoach.ch/registrieren">30 Tage kostenlos testen</a>
+ <p class="terms">Karte bei der Anmeldung erforderlich. Nach dem Test läuft PULSE kostenpflichtig weiter. Du zahlst monatlich pro aktivem Kunden.</p>
+</div></section>
 </main>
 <footer class="foot">
   <div class="wrap">
     <div class="foot__in">
-      <div><a href="index.html" class="brand"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span>PULSE</a><p>Results as a Service.<br>Dein persönlicher Health Coach mit App.</p></div>
+      <div><a href="index.html" class="brand"><span class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h7l4-8 5 16 4-8h8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></span>PULSE</a><p>PULSE Business<br>Für Studios und Personal Trainer.</p></div>
       <nav class="foot__nav" aria-label="Weitere Seiten">
-        <div><b>PULSE</b><a href="index.html">Für Privatkunden</a><a href="unternehmen.html">Für Unternehmen</a><a href="affiliate.html">Partnerprogramm</a><a href="index.html#die-app">App-Vorschau</a></div>
-        <div><b>Rechtliches</b><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a><a href="disclaimer.html">Gesundheits- &amp; KI-Hinweis</a></div>
-        <div><b>Service</b><a href="abo-kuendigen.html">Abo kündigen</a><a href="widerruf.html">Widerruf</a><a href="kontakt.html">Kontakt &amp; Support</a></div>
+        <div><b>PULSE</b><a href="index.html">Für Privatkunden</a><a href="unternehmen.html">Für Unternehmen</a><a href="affiliate.html">Partnerprogramm</a><a href="marketplace.html">Marketplace</a></div>
+        <div><b>Rechtliches</b><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB für Privatkunden</a><a href="disclaimer.html">Gesundheits- &amp; KI-Hinweis</a></div>
+        <div><b>Service</b><a href="abo-kuendigen.html">Privatabo kündigen</a><a href="widerruf.html">Widerruf für Privatkunden</a><a href="kontakt.html">Kontakt &amp; Support</a></div>
       </nav>
     </div>
     <small>© 2026 10X Group GmbH · Ulmenstrasse 11 · 9000 St. Gallen</small>
   </div>
 </footer>
 <script src="pages.js"></script>
+<script src="assets/biz/product-story.js"></script>
+<script src="assets/biz/studio.js"></script>
 </body>
 </html>

@@ -8,7 +8,7 @@ if (process.env.VERCEL_ENV === 'production' &&
 const root = join(__dirname, '..'), output = join(root, 'public');
 rmSync(output, { recursive: true, force: true }); mkdirSync(output);
 for (const file of readdirSync(root)) {
-  if (/\.(html|css)$/.test(file) || ['onboarding-schema.js', 'checkout-availability.js', 'support-form.js', 'onboarding-v4.js', 'home.js', 'scenes.js', 'pages.js', 'app.js'].includes(file))
+  if (/\.(html|css)$/.test(file) || ['onboarding-schema.js', 'checkout-availability.js', 'support-form.js', 'onboarding-v4.js', 'home.js', 'scenes.js', 'pages.js', 'app.js', 'studio-business.js'].includes(file))
     copyFileSync(join(root, file), join(output, file));
 }
 cpSync(join(root, 'assets'), join(output, 'assets'), { recursive: true });

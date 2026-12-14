@@ -435,6 +435,14 @@ section[id]{scroll-margin-top:90px}
 /* Kapitel-Titel: Wörter laufen ein */
 .dcopy h2 .wd{display:inline-block;opacity:0;transform:translateY(14px);filter:blur(6px);transition:opacity .5s var(--ease),transform .6s var(--ease),filter .6s var(--ease)}
 .dcopy h2.go .wd{opacity:1;transform:none;filter:none}
+@media(max-width:599px), (pointer:coarse) and (orientation:landscape) and (max-height:500px){
+  .dcopy h2 span{color:var(--v2)}
+  @supports ((background-clip:text) or (-webkit-background-clip:text)){
+    .dcopy h2 .wd{background:linear-gradient(100deg,var(--from,var(--v2)),var(--to,var(--v2)));background-clip:text;-webkit-background-clip:text;color:transparent}
+    .dcopy h2 .wd:first-child{--from:#7047f5}
+    .dcopy h2 .wd:last-child{--to:#84a8de}
+  }
+}
 .dcopy p.ds{transition:opacity .5s ease .25s}
 .dcopy p.ds.fade{opacity:0;transition:none}
 
@@ -588,4 +596,69 @@ section[id]{scroll-margin-top:90px}
   .store{min-width:0;flex:1 1 150px}
 }
 .anchor-tag{position:absolute;top:0;left:0;width:1px;height:1px;pointer-events:none}
+.mobile-beat{display:none}
+.mlay .hcopy .pill{background:transparent;box-shadow:none;padding:0}
+.mlay .pill .d{display:none}
+.mlay .mobile-beat{display:block;width:78%;max-width:288px;height:32px;margin:6px auto 4px;color:var(--v);stroke:currentColor;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.mlay .hcopy .h-hero{margin-top:0}
+.mlay:not(.tlay) .hcopy .lead{margin-top:12px;line-height:1.45}
+.mlay:not(.tlay) .hcopy .ctas{margin-top:16px}
+.x-menu{visibility:hidden}
+body.menu-open .x-menu{visibility:visible}
+@media(max-height:560px){
+  body.menu-open .x-menu{justify-content:flex-start;overflow-y:auto;overscroll-behavior:contain;padding:80px 24px max(24px,env(safe-area-inset-bottom))}
+  body.menu-open .x-menu>a{flex:none}
+}
+.mobile-beat path:first-child{opacity:.72}
+.mobile-beat__trace{stroke-dasharray:27 110;animation:mobile-beat-run 2.8s linear infinite}
+@keyframes mobile-beat-run{0%{stroke-dashoffset:27}68%,100%{stroke-dashoffset:-100}}
+@media(prefers-reduced-motion:reduce){.mobile-beat__trace{animation:none;stroke-dasharray:none}}
+@media(max-width:1100px){
+  #die-app .tile{display:flex;flex-direction:column;align-items:flex-start;padding-bottom:0}
+  #die-app .tile .mini{position:relative;inset:auto;align-self:center;flex:none;height:clamp(235px,36vw,330px);margin-top:22px;transform:none;transition:none;max-width:100%}
+  #die-app .tile--big .mini{height:clamp(350px,60vw,490px)}
+  #die-app .mini .ph{margin-inline:auto;max-width:100%}
+  #die-app .tile .tag{align-self:flex-start}
+}
+@media(max-width:1100px){
+  #business{padding-bottom:0}
+  #business+.closer{padding-top:clamp(48px,8vw,72px)}
+  .closer .sub{margin-top:16px}
+}
+.stage .whiteout,.stage #badge{pointer-events:none}
+.mlay .hcopy,.mlay .dcopy,.mlay .rcopy{text-align:center}
+.mlay .ctas{justify-content:center}
+.mlay .ctas small{flex-basis:100%;margin-left:0}
+.tlay .hcopy{width:560px}
+.tlay .h-hero{font-size:58px}
+.tlay .lead{max-width:500px;margin-inline:auto;font-size:19px}
+.tlay .hcopy .lead{margin-top:12px;line-height:1.4}
+.tlay .hcopy .ctas{margin-top:14px}
+.mlay .ph--app.inhero .ntf{left:12px;right:12px}
+.why__img img{object-position:80% 0}
+@media(max-width:1100px){
+  .why__img{min-height:0;aspect-ratio:16/10}
+  .why__img img{height:100%;transform:none!important;object-position:80% 0}
+  .why__n.n1{right:auto;max-width:min(44%,330px)}
+}
+@media(max-width:640px){
+  .why__img{aspect-ratio:4/5}
+  .why__img img{object-position:79% top}
+  .why__n.n1,.why__n.n2{position:relative;inset:auto!important;margin:0 12px 10px}
+  .why__img{display:flex;flex-direction:column;justify-content:flex-end}
+  .why__n.n1{margin-top:auto}
+  .video-grid,.pricegrid,.faqgrid,.bizgrid{grid-template-columns:minmax(0,1fr)}
+  .video-wrap .ph{max-width:100%;height:auto;aspect-ratio:310/630}
+  .price .amt{white-space:normal}
+  .store{min-inline-size:0}
+}
+@media(max-width:640px), (pointer:coarse) and (orientation:landscape) and (max-height:500px){
+  .tr--alps img{object-position:center top}
+}
+@media(max-width:359px){
+  .wrap{width:calc(100% - 32px)}
+  .price,.start,.partner,.biz .in{padding:24px}
+  .tile .mini{max-width:94%}
+  .tile .mini .ph{max-width:100%}
+}
 .bizcta{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}.bizlnk{color:#fff;font-weight:600;font-size:15px;opacity:.86;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:2px}.bizlnk:hover{opacity:1;border-color:#fff}

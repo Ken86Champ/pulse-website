@@ -12,7 +12,7 @@
   var CH=[
     {t:'07:30',l:'Tag starten',h:'startet deinen Tag.',ds:'Kennt deinen Plan und deine Erholung und setzt den Fokus, bevor du daran denken musst.',app:'heute',an:'Heute',n:'Training 18:00 eingeplant · Erinnerung 17:30',na:.6},
     {t:'12:30',l:'Essen per Foto',h:'versteht dein Essen.',ds:'Ein Foto genügt. PULSE schätzt die Mahlzeit ein und trägt sie direkt in deine App ein.',app:'ernaehrung',an:'Ernährung',n:'Mittagessen erfasst · 600–700 kcal',na:.5},
-    {t:'18:40',l:'Training per Sprachnachricht',h:'führt dich durchs Training.',ds:'Sätze und Gewichte per Sprachnachricht. Workout und Fortschritt aktualisieren sich von selbst.',app:'workout',an:'Workout',n:'Bankdrücken · Satz 3 gespeichert',na:.4},
+    {t:'18:40',l:'Training mit Übungsvideo',h:'zeigt dir die Übung.',ds:'Schau dir die Bewegung im Video an. Danach sagst du PULSE per Sprachnachricht, wie viele Wiederholungen du mit welchem Gewicht geschafft hast.',app:'workout',an:'Workout',n:'Bankdrücken · Satz 3 gespeichert',na:.4},
     {t:'21:30',l:'Erholung',h:'denkt an deine Erholung.',ds:'Am Abend zieht PULSE Bilanz und bereitet den nächsten Tag vor, inklusive Schlaf.',app:'recovery',an:'Erholung',n:'Schlafziel gesetzt · Licht aus 23:00',na:.1},
     {t:'Sa',l:'Laborbefund',h:'liest deine Laborwerte.',ds:'Befund hochladen, PULSE ordnet die Werte ein und sagt dir, was du mit deinem Arzt besprechen solltest.',app:'longevity',an:'Longevity',n:'Befund eingeordnet · 4 von 6 im Bereich',na:.4}
   ];
@@ -88,8 +88,8 @@
     hcopy:[[0,24,96,1,1],[.09,10,60,1.08,0]],
     htrust:[[0,24,900,1,0]],
     pline:[[0,0,2000,1,0]],
-    chatph:[[0,-27,346,.7,1],[.13,35,166,.86,1],[.66,35,166,.86,1],[.72,35,166,.6,0]],
-    app:[[0,196,338,.6,1],[.08,236,338,.6,0],[.66,35,182,.3,0],[.72,35,182,.36,1],[.87,35,182,.36,1],[.9,35,182,.3,0]],
+    chatph:[[0,-52,310,.565,1],[.13,35,166,.86,1],[.66,35,166,.86,1],[.72,35,166,.6,0]],
+    app:[[0,134,310,.49,1],[.08,150,310,.49,0],[.66,35,182,.3,0],[.72,35,182,.36,1],[.87,35,182,.36,1],[.9,35,182,.3,0]],
     applabel:[[0,50,2000,1,0]],
     dcopy:[[.10,24,104,1,0],[.15,24,94,1,1],[.64,24,94,1,1],[.68,24,84,1,0]],
     prog:[[.12,24,78,1,0],[.15,24,78,1,1],[.64,24,78,1,1],[.67,24,78,1,0]],
@@ -113,13 +113,21 @@
   var cv=$('cv'), stage=$('stage'), act=d.querySelector('.act1'), nav=$('nav');
   var bgLight=$('bgLight'), bgGlow=$('bgGlow'), badge=$('badge'), white=$('white');
   var arc=$('arc'), rPct=$('rPct'), rBar=$('rBar');
-  var mobile=false, vw=0, vh=0, cvS=1;
+  var mobile=false, tablet=false, vw=0, vh=0, cvS=1;
+  // Wider portrait/square displays get a full-width composition, not a stretched handset.
+  var KT=Object.assign({},KM,{
+    hcopy:[[0,100,96,1,1],[.09,100,84,1,0]],
+    chatph:[[0,129,330,.52,1],[.13,215,166,.86,1],[.66,215,166,.86,1],[.72,215,166,.6,0]],
+    app:[[0,307,330,.47,1],[.08,319,330,.47,0],[.66,215,182,.3,0],[.72,215,182,.36,1],[.87,215,182,.36,1],[.9,215,182,.3,0]]
+  });
 
   function layout(){
     vw=w.innerWidth; vh=stage.clientHeight||w.innerHeight;
-    mobile = vw<820 || vw/vh<.8;
+    tablet = vw>=600 && vw<=1100 && vw/vh<=1.22;
+    mobile = tablet || (vw<600 && vw/vh<1.22) || vw/vh<.8;
     root.classList.toggle('mlay',mobile);
-    var W=mobile?400:1440, H=mobile?860:900;
+    root.classList.toggle('tlay',tablet);
+    var W=tablet?760:mobile?400:1440, H=mobile?860:900;
     cv.style.width=W+'px';cv.style.height=H+'px';
     cvS=Math.min(vw/W,vh/H);
     if(!mobile) cvS=Math.min(cvS,1.35);
@@ -183,9 +191,10 @@
     var r=act.getBoundingClientRect(), span=act.offsetHeight-vh;
     var p=clamp(-r.top/span,0,1);
     if(Math.abs(p-lastP)<.00005)return;lastP=p;
-    var K=mobile?KM:KD;
+    var K=tablet?KT:mobile?KM:KD;
     for(var k in K){var v=sample(K[k],p),e=els[k];
-      e.style.transform='translate('+v[1].toFixed(1)+'px,'+v[2].toFixed(1)+'px) scale('+v[3].toFixed(4)+')';
+      var x=v[1]+(tablet && K[k]===KM[k]?180:0);
+      e.style.transform='translate('+x.toFixed(1)+'px,'+v[2].toFixed(1)+'px) scale('+v[3].toFixed(4)+')';
       e.style.opacity=v[4].toFixed(3);
       e.style.visibility=v[4]<.01?'hidden':'visible';
     }
@@ -297,7 +306,7 @@
   /* Menü */
   var burger=$('burger');
   burger.addEventListener('click',function(){var o=d.body.classList.toggle('menu-open');burger.setAttribute('aria-expanded',o)});
-  d.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){d.body.classList.remove('menu-open')})});
+  d.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){d.body.classList.remove('menu-open');burger.setAttribute('aria-expanded','false')})});
   /* Video */
   var iv=$('introVideo'), sb=$('soundBtn');
   if(iv&&sb){sb.addEventListener('click',function(){
