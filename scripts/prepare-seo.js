@@ -83,5 +83,7 @@ write('llms.txt',[
 if(production){
   const proof='a30f6800aa3b48a0b5342fb37db26f6d';
   write(proof+'.txt',proof);
+  const googleFile='google88e467845c880f1a.html';
+  write(googleFile,'google-site-verification: '+googleFile);
 }
 console.log('SEO: '+urls.length+' URLs, '+(production?'Produktion':'Vorschau ohne Indexierung'));
