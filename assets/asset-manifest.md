@@ -2,7 +2,7 @@
 
 | Datei | Herkunft | Verwendung |
 |---|---|---|
-| pulse-intro.mp4, pulse-intro-poster.jpg | Original-Website PULSE | Startseite, Video |
+| pulse-film.mp4, pulse-film-poster.jpg | Lara-Film v10 (KI-generiert), 720p-Webfassung | Startseite, Video |
 | swiss-alps.jpg | Original-Website / v1 | Startseite |
 | p1–p3, p5.jpg | v1-Entwurf | Startseite, Avatare |
 | meal.jpg | KI-generiert | Chat-Szene, Foto einer Mahlzeit |
