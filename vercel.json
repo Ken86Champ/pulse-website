@@ -36,6 +36,23 @@
           "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
         }
       ]
+    },
+    {
+      "source": "/studio/(.*)",
+      "headers": [
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.supabase.co; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
+        }
+      ]
     }
   ],
   "outputDirectory": "public",
@@ -88,6 +105,12 @@
       "source": "/business-tour-visualisierung.html",
       "destination": "/unternehmen.html",
       "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/studio/:code",
+      "destination": "/onboarding-studio.html"
     }
   ]
 }

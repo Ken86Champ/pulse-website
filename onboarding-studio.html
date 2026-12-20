@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="description" content="Starte dein PULSE-Coaching über dein Studio.">
+<title>Dein Coach von deinem Studio | PULSE</title>
+<link rel="stylesheet" href="/fonts.css">
+<style>
+:root{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#1d1930;background:#f7f5fc}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:28px 18px 48px;display:flex;flex-direction:column;align-items:center}
+main{width:100%;max-width:440px}[hidden]{display:none!important}a{color:#5734dc}
+.kopf{display:flex;align-items:center;gap:14px;margin-bottom:26px;min-height:64px}
+.logo{width:64px;height:64px;border-radius:16px;object-fit:contain;background:#fff;border:1px solid #e7e1f3}
+.anfang{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;background:#5734dc;color:#fff;font-size:27px;font-weight:700}
+.studio{font-size:18px;font-weight:700;overflow-wrap:anywhere}.mit{font-size:14px;color:#6b647d;margin-top:2px}
+h1{font-family:"Inter Tight",Inter,sans-serif;font-size:34px;line-height:1.1;letter-spacing:-.03em;margin:0 0 12px}
+.lead{font-size:17px;line-height:1.5;color:#554e68;margin:0 0 22px}
+.preis{background:#fff;border:1px solid #e7e1f3;border-radius:18px;padding:18px 20px;margin-bottom:22px}
+.preis b{font-size:20px;display:block;margin-bottom:4px}.preis span{font-size:15px;line-height:1.5;color:#554e68}
+label.feld{display:block;font-size:14px;font-weight:600;margin-bottom:14px}
+.feld input,.feld select{display:block;width:100%;margin-top:6px;padding:14px;border:1px solid #cfc7e2;border-radius:12px;font:inherit;font-size:16px;font-weight:400;background:#fff;color:inherit}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ja{display:flex;gap:11px;font-size:14px;line-height:1.5;margin:14px 0;color:#403955}.ja input{width:20px;height:20px;flex:none;margin:1px 0 0;accent-color:#5734dc}
+.knopf{display:block;width:100%;padding:17px;border:0;border-radius:14px;background:#5734dc;color:#fff;font:inherit;font-size:17px;font-weight:700;cursor:pointer;margin-top:20px;text-align:center;text-decoration:none}
+.knopf:disabled{opacity:.55;cursor:wait}.leise{background:none;color:#5734dc;border:1px solid #cfc7e2}
+:is(input,select,button,a):focus-visible{outline:3px solid #b9a6ff;outline-offset:2px}
+.klein{font-size:13px;line-height:1.55;color:#6b647d;margin-top:14px}.fehler{color:#b3261e;font-size:15px;line-height:1.5;min-height:0;margin:14px 0 0}
+footer{margin-top:40px;font-size:12px;color:#6b647d;text-align:center;line-height:1.9}footer a{color:inherit;margin:0 6px}
+</style>
+</head>
+<body>
+<main>
+  <p id="warten" class="lead" role="status">Einen Moment …</p>
+  <div id="kopf" class="kopf" hidden><img id="logo" class="logo" alt="" hidden><div id="anfang" class="anfang" aria-hidden="true" hidden></div><div><div id="studio" class="studio"></div><div class="mit">Coaching mit PULSE</div></div></div>
+
+  <section id="anmeldung" hidden>
+    <h1 id="titel"></h1>
+    <p class="lead">PULSE begleitet dich zwischen den Trainings: Training, Ernährung und deine Fragen, direkt auf deinem Handy.</p>
+    <div class="preis"><b>7 Tage kostenlos</b><span>Danach CHF 29 pro Monat, monatlich kündbar. Heute wird nichts abgebucht. Die 7 Tage beginnen erst, wenn dein Coaching eingerichtet und verbunden ist.</span></div>
+    <form id="form">
+      <div class="zwei"><label class="feld">Vorname<input name="firstName" autocomplete="given-name" maxlength="60" required></label><label class="feld">Nachname<input name="lastName" autocomplete="family-name" maxlength="60" required></label></div>
+      <label class="feld">E-Mail<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label class="feld">Handynummer<input name="phone" type="tel" autocomplete="tel" maxlength="25" placeholder="079 123 45 67" required></label>
+      <label class="feld">Land<select name="country" autocomplete="country"><option value="CH">Schweiz</option><option value="LI">Liechtenstein</option><option value="DE">Deutschland</option><option value="AT">Österreich</option></select></label>
+      <label class="ja"><input type="checkbox" name="adult" required><span>Ich bin mindestens 18 Jahre alt.</span></label>
+      <label class="ja"><input type="checkbox" name="healthConsent" required><span>PULSE und mein Studio dürfen meine Gesundheits- und Trainingsdaten für mein Coaching verarbeiten. Das kann ich jederzeit widerrufen. <a href="/datenschutz.html" target="_blank" rel="noopener">Datenschutz</a></span></label>
+      <label class="ja"><input type="checkbox" name="termsAccepted" required><span>Ich bestelle 7 kostenlose Tage und danach PULSE für CHF 29 pro Monat. Kündige ich vor Testende, kostet es nichts. Es gelten die <a href="/onboarding-studio-agb.html" target="_blank" rel="noopener">Bedingungen</a>.</span></label>
+      <p id="fehler" class="fehler" role="alert"></p>
+      <button id="weiter" class="knopf" type="submit">Weiter zur Karte</button>
+      <p class="klein">Deine Karte gibst du bei unserem Zahlungspartner Stripe ein. Dein Studio sieht deine Kartendaten nicht.</p>
+    </form>
+  </section>
+
+  <section id="fertig" hidden>
+    <h1 id="ftitel"></h1><p id="ftext" class="lead"></p>
+    <div id="fpreis" class="preis"><b id="fstand"></b><span id="fdetail"></span></div>
+    <a id="beleg" class="knopf leise" hidden>Testbedingungen speichern</a>
+    <button id="kuendigen" class="knopf leise" type="button" hidden>Test kündigen</button>
+    <p id="ffehler" class="fehler" role="alert"></p>
+    <p class="klein">Bewahre diesen Link auf. Damit kannst du deinen Test jederzeit kündigen.</p>
+  </section>
+</main>
+<footer><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><a href="/abo-kuendigen.html">Abo kündigen</a><a href="/kontakt.html">Kontakt</a><br>© 2026 10X Group GmbH, St. Gallen</footer>
+<script>
+(function(){
+'use strict';
+var $=function(id){return document.getElementById(id)},suche=new URLSearchParams(location.search);
+var code=(location.pathname.match(/^\/studio\/([a-z0-9]{10})\/?$/)||[])[1]||'',sitzung=suche.get('session_id'),kunde=suche.get('kunde');
+var versuch,versuchInhalt;
+function stopp(text){$('warten').hidden=false;$('warten').textContent=text}
+function kopf(s){
+  $('studio').textContent=s.name;$('kopf').hidden=false;$('warten').hidden=true;
+  var buchstabe=function(){$('logo').hidden=true;$('anfang').textContent=(s.name||'P').trim().charAt(0).toUpperCase();$('anfang').hidden=false};
+  if(s.logoUrl){$('logo').onerror=buchstabe;$('logo').src=s.logoUrl;$('logo').alt='Logo '+s.name;$('logo').hidden=false}else buchstabe();
+}
+async function hole(pfad){var r=await fetch(pfad,{cache:'no-store'});var d=await r.json().catch(function(){return{}});return{ok:r.ok,status:r.status,d:d}}
+async function anmeldung(){
+  var r=await hole('/api/studio?code='+encodeURIComponent(code));
+  if(!r.ok)return stopp(r.status===404?'Dieses Studio haben wir nicht gefunden. Bitte scanne den QR-Code noch einmal oder frag dein Studio.':'Die Seite ist gerade nicht verfügbar. Bitte versuch es später noch einmal.');
+  kopf(r.d);document.title='Dein Coach von '+r.d.name+' | PULSE';
+  $('titel').textContent='Dein Coach von '+r.d.name;$('anmeldung').hidden=false;
+}
+$('form').addEventListener('submit',async function(e){
+  e.preventDefault();var f=e.target,a={};
+  ['firstName','lastName','email','phone','country'].forEach(function(k){a[k]=f.elements[k].value.trim()});
+  ['adult','healthConsent','termsAccepted'].forEach(function(k){a[k]=f.elements[k].checked});
+  var inhalt=JSON.stringify({angaben:a,code:code,kunde:kunde||null,consentVersion:'pulse-studio-2026-12-20-v1'});
+  // Derselbe Inhalt behält seine Kennung: ein Doppelklick öffnet dieselbe Sitzung, nicht zwei.
+  if(inhalt!==versuchInhalt){versuchInhalt=inhalt;versuch=crypto.randomUUID()}
+  $('fehler').textContent='';$('weiter').disabled=true;$('weiter').textContent='Einen Moment …';
+  try{
+    var r=await fetch('/api/studio-checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign(JSON.parse(inhalt),{attemptId:versuch}))});
+    var d=await r.json().catch(function(){return{}});
+    if(r.ok&&d.checkoutUrl&&new URL(d.checkoutUrl).origin==='https://checkout.stripe.com'){location.assign(d.checkoutUrl);return}
+    $('fehler').textContent=d.error||'Das hat nicht geklappt. Bitte versuch es noch einmal.';
+  }catch(_){$('fehler').textContent='Keine Verbindung. Bitte versuch es noch einmal.'}
+  $('weiter').disabled=false;$('weiter').textContent='Weiter zur Karte';
+});
+async function fertig(){
+  var s;
+  for(var i=0;i<10;i++){
+    // checkout-status gleicht die Sitzung mit Stripe ab, falls der Webhook noch unterwegs ist.
+    await hole('/api/checkout-status?flow=trial&session_id='+encodeURIComponent(sitzung)).catch(function(){});
+    s=await hole('/api/studio?session_id='+encodeURIComponent(sitzung)).catch(function(){return{ok:false}});
+    if(s.ok&&s.d.status!=='awaiting_setup')break;
+    if(s.status===404||s.status===400)return stopp('Diese Anmeldung haben wir nicht gefunden. Bitte frag dein Studio.');
+    await new Promise(function(r){setTimeout(r,2500)});
+  }
+  if(!s.ok||s.d.status==='awaiting_setup')return stopp('Deine Karte ist noch nicht bestätigt. Lade die Seite in ein paar Minuten neu und hinterlege sie bitte nicht ein zweites Mal.');
+  kopf(s.d);$('fertig').hidden=false;
+  var st=s.d.status,ende=s.d.trialEnd?new Date(s.d.trialEnd).toLocaleString('de-CH',{timeZone:'Europe/Zurich',dateStyle:'long',timeStyle:'short'}):'';
+  if(st==='cancelled'){$('ftitel').textContent='Dein Abo ist beendet.';$('ftext').textContent='Es wird nichts mehr abgebucht.';$('fpreis').hidden=true;return}
+  if(st==='active'){$('ftitel').textContent='Deine Mitgliedschaft läuft.';$('ftext').textContent='Verwalten und kündigen kannst du sie unten über „Abo kündigen“.';$('fstand').textContent='CHF 29 pro Monat';$('fdetail').textContent='Monatlich kündbar.';return}
+  if(st==='trialing'){$('ftitel').textContent='Deine 7 Tage laufen.';$('ftext').textContent='Viel Spass mit deinem Coach.';$('fstand').textContent='Kostenlos bis '+ende;$('fdetail').textContent='Danach CHF 29 pro Monat.'}
+  else{$('ftitel').textContent='Geschafft. Du bist dabei.';$('ftext').textContent=s.d.name+' richtet jetzt dein Coaching ein und meldet sich mit deinem Zugang bei dir.';$('fstand').textContent='Heute wird nichts abgebucht';$('fdetail').textContent='Die 7 kostenlosen Tage beginnen, sobald dein Coaching eingerichtet und verbunden ist.'}
+  $('beleg').href='/api/trial-confirmation?session_id='+encodeURIComponent(sitzung);$('beleg').hidden=false;$('kuendigen').hidden=false;
+}
+$('kuendigen').addEventListener('click',async function(){
+  if(!confirm('Test wirklich kündigen? Dein Coach hört dann auf, und es wird nichts abgebucht.'))return;
+  $('kuendigen').disabled=true;$('ffehler').textContent='';
+  try{
+    var r=await fetch('/api/trial-cancel',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({session_id:sitzung})});
+    var d=await r.json();if(!r.ok)throw Error();
+    if(d.status==='use_portal')location.assign('/abo-kuendigen.html');else location.reload();
+  }catch(_){$('ffehler').textContent='Die Kündigung ist noch nicht bestätigt. Bitte versuch es noch einmal oder schreib uns über „Kontakt“.';$('kuendigen').disabled=false}
+});
+(sitzung?fertig():anmeldung()).catch(function(){stopp('Die Seite ist gerade nicht verfügbar. Bitte versuch es später noch einmal.')});
+})();
+</script>
+</body></html>
